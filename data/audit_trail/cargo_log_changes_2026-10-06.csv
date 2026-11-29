@@ -1,0 +1,76 @@
+row_id,action,field,old_value,new_value,source_name,source_url,note,batch
+89,corrected,Price (US$/MMBtu),,17.16,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,Vitol 8-9 Jun 2026; Daily Star says 'about $18' (conflict recorded),sweep
+89,corrected,Delivery window,"8–9, 9–10 or 14–15 Jun 2026 (supplier per window not reported)",8-9 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,,sweep
+90,corrected,Price (US$/MMBtu),,17.36,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,BP 9-10 Jun 2026,sweep
+90,corrected,Delivery window,As row above,9-10 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,,sweep
+91,corrected,Price (US$/MMBtu),,17.24,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,Gunvor 14-15 Jun 2026,sweep
+91,corrected,Delivery window,As row above,14-15 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,,sweep
+95,corrected,Price (US$/MMBtu),,18.68,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,BP 26-27 Jun 2026,sweep
+95,corrected,Delivery window,"26–27 Jun, 30 Jun–1 Jul or 6–7 Jul 2026 (per supplier not reported)",26-27 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,,sweep
+96,corrected,Price (US$/MMBtu),,18.64,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,TotalEnergies 30 Jun-1 Jul 2026; row split: second cargo added as addition A10,sweep
+96,corrected,No. of cargoes,2,1,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,,sweep
+96,corrected,Delivery window,As row above,30 Jun-1 Jul 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,,sweep
+120,corrected,Date,20 Sep 2026,13 Sep 2026,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,44th purchase committee held Sunday 13 Sep 2026 (log had 20 Sep),sweep
+121,corrected,Date,20 Sep 2026,13 Sep 2026,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,,sweep
+122,corrected,Date,20 Sep 2026,13 Sep 2026,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,,sweep
+123,corrected,Date,20 Sep 2026,13 Sep 2026,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,,sweep
+127,added,(whole row),,"Excelerate Energy LP (US), 13.55",The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-procure-one-cargo-lng-70000-mts-fertiliser,was A01. 17th purchase committee of 2024; TBS gives US$13.558 and Tk 609.27 crore,sweep
+128,added,(whole row),,"Gunvor Singapore Pte Ltd (Singapore), 13.57",BSS; Daily Observer,https://bssnews.net/business/213490,"was A02. 6th advisers' purchase committee of 2024; same price as Cargo Log ID 44 (TotalEnergies, Tk 640.15 crore) - check ID 44 is not a mis-attribution",sweep
+129,added,(whole row),,"Gunvor Singapore Pte Ltd (Singapore), 13.77",BSS; Daily Observer,https://bssnews.net/business/213490,was A03. same meeting,sweep
+130,added,(whole row),,"TotalEnergies Gas & Power Ltd (UK), 16.43",The Financial Express,https://thefinancialexpress.com.bd/trade/bangladesh-intends-to-buy-2-more-spot-lng-cargoes-by-mid-march,was A04. approval date not found; used only in delivery-month analysis,sweep
+131,added,(whole row),,"Not reported, 15.73",Prothom Alo,https://www.prothomalo.com/business/wde8epsmf9,was A05. approved about a fortnight before 18 Mar 2025; supplier not reported,sweep
+132,added,(whole row),,"Not reported, 15.47",Prothom Alo,https://www.prothomalo.com/business/wde8epsmf9,was A06. same report,sweep
+133,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 13.52",The Daily Star; The Business Standard,https://d11.thedailystar.net/business/news/govt-buy-tk-569-crore-worth-lng-spot-market-3925361,was A07. 24th advisers' purchase committee of 2025,sweep
+134,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), nan",Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/378159/govt-to-procure-2-cargos-lng-1.20c-litres-soybean,was A08. price not reported (Tk total only),sweep
+135,added,(whole row),,"TotalEnergies Gas & Power Ltd (UK), nan",Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/378159/govt-to-procure-2-cargos-lng-1.20c-litres-soybean,was A09. price not reported (Tk total only),sweep
+136,added,(whole row),,"TotalEnergies Gas & Power Ltd (UK), 18.84",The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,was A10. second TotalEnergies cargo split from Cargo Log ID 96,sweep
+137,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), nan",Daily Observer; The Financial Express,https://www.observerbd.com/news/522379,was A11. price not reported,sweep
+138,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), nan",The Financial Express,https://thefinancialexpress.com.bd/trade/vitol-asia-continues-to-dominate-bd-lng-market,was A12. price not reported,sweep
+139,added,(whole row),,"Gunvor Singapore Pte Ltd (Singapore), nan",The Business Standard,https://www.tbsnews.net/bangladesh/govt-procure-1-cargo-lng-70000-tonnes-fertiliser-1147451,was A13. price not reported,sweep
+44,flagged,(whole row),,,BSS,https://bssnews.net/business/213490,possible duplicate of ID 128; both kept,sweep
+Lists!B2,corrected,Standard cargo size (MMBtu),3360000,3218000,BSS,,decision 6 Oct 2026; 3.36 m kept as a sensitivity,sweep
+2,corrected,Date,01 Oct 2021,06 Oct 2021,BSS,https://www.bssnews.net/news/21208,,2020-23
+2,corrected,Date type,Delivery,Approval,BSS,https://www.bssnews.net/news/21208,,2020-23
+2,corrected,Date accuracy,Month only,Exact day,BSS,https://www.bssnews.net/news/21208,,2020-23
+2,corrected,Price (US$/MMBtu),35.89,35.8932,BSS,https://www.bssnews.net/news/21208,,2020-23
+2,corrected,Reported total cost (Tk crore),,1205.73,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Date,01 Oct 2021,06 Oct 2021,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Date type,Delivery,Approval,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Date accuracy,Month only,Exact day,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Price (US$/MMBtu),36.95,36.9506,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Reported total cost (Tk crore),,1241.23,BSS,https://www.bssnews.net/news/21208,,2020-23
+3,corrected,Supplier,Gunvor,Gunvor Singapore Pte Ltd (Singapore),BSS,https://www.bssnews.net/news/21208,,2020-23
+6,corrected,Date,22 Jun 2022,01 Jun 2022,BSS,https://www.bssnews.net/business/64086,,2020-23
+6,corrected,Date type,Delivery,Approval,BSS,https://www.bssnews.net/business/64086,,2020-23
+6,corrected,Reported total cost (Tk crore),,838.91,BSS,https://www.bssnews.net/business/64086,,2020-23
+6,corrected,Verification,Press – 1 source,Conflicting sources,BSS,https://www.bssnews.net/business/64086,,2020-23
+1,corrected,Verification,Press – 1 source,Conflicting sources,Dhaka Tribune; UNB,see data/sweep/hist_2020_2023/cargoes_2020_2021.csv,"Probably the cargo approved on 22 Sep 2021 at US$29.89 (Dhaka Tribune, UNB); FE gives US$28 and Quantum 'around $28-$29'. Not added as a separate cargo.",2020-23
+4,flagged,Notes,,,BSS,https://www.bssnews.net/business/61519,possible 18 May 2022 approval,2020-23
+5,flagged,Notes,,,BSS,https://www.bssnews.net/business/61519,possible 18 May 2022 approval,2020-23
+8,corrected,Verification,Press – 2+ sources agree,Conflicting sources,The Business Standard; Jago News,https://www.tbsnews.net/bangladesh/energy/govt-buy-another-cargo-lng-spot-market-592286,"Approval date 14 Feb 2023 (TBS) vs 15 Feb 2023 (Jago News, 'held today'); log keeps 15 Feb.",2020-23
+12,corrected,Verification,Press – 2+ sources agree,Conflicting sources,New Age via CPD,https://cpd-power-energy-study.com/?p=2160,"New Age (repost on CPD site) gives US$10.90 vs US$10.98 (Daily Star, FE; BSS 10.9788).",2020-23
+14,corrected,Verification,Press – 2+ sources agree,Conflicting sources,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-clears-import-of-four-lng-cargoes,"US$12.47 (FE, New Age, S&P) vs US$12.49 (Daily Star); delivery 8-9 Jun 2023 confirmed by FE.",2020-23
+22,flagged,Notes,,,Dhaka Tribune; TBS,https://www.dhakatribune.com/bangladesh/324656/lng,Tk total 674.35 crore (Dhaka Tribune) vs 647.35 (BSS; FE Tk 6.47 bn); delivery 12-13 Oct (TBS/Reuters) vs 25-26 Oct 2023 (FE).,2020-23
+7,flagged,Notes,,,The Business Standard; Reuters,https://www.tbsnews.net/bangladesh/energy/govt-buy-another-cargo-lng-spot-market-592286,Approval date 31 Jan 2023 (TBS) vs 1 Feb 2023 in the log; cargo arrived about 21 Feb 2023 at US$19.74 (Reuters via Kitco).,2020-23
+140,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 3.8321",The Daily Star,https://www.thedailystar.net/business/news/lng-purchase-spot-markets-cut-costs-27pc-1955589,,2020-23
+141,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 9.3123",The Financial Express,https://mail.thefinancialexpress.com.bd/trade/spot-lng-purchase-from-tainted-singapore-company-approved-1613614705,,2020-23
+142,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 9.3611",The Financial Express,https://mail.thefinancialexpress.com.bd/trade/spot-lng-purchase-from-tainted-singapore-company-approved-1613614705,,2020-23
+143,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 7.44",The Daily Star,https://thedailystar.net/node/2058433,,2020-23
+144,added,(whole row),,"AOT Trading AG (Switzerland), 8.345",The Daily Star,https://thedailystar.net/node/2058433,,2020-23
+145,added,(whole row),,"Excelerate Energy LP (US), 6.53",The Daily Star,https://www.thedailystar.net/business/news/govt-import-50000-tonnes-rice-india-2066333,,2020-23
+146,added,(whole row),,"AOT Trading AG (Switzerland), 7.2855",The Business Standard,https://www.tbsnews.net/economy/trade/bangladesh-plans-buy-spot-cargo-switzerland-228301,,2020-23
+147,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 8.012",The Daily Star,https://www.thedailystar.net/business/news/govt-buy-more-lng-spot-market-2081653,,2020-23
+148,added,(whole row),,"AOT Trading AG (Switzerland), 10.199",UNB,https://unb.com.bd/category/Bangladesh/govt-approves-proposal-to-import-sinofarm-vaccine/69914,,2020-23
+149,added,(whole row),,"Excelerate Energy LP (US), not found",The Business Standard (UNB),https://www.tbsnews.net/node/261838,,2020-23
+150,added,(whole row),,"Excelerate Energy LP (US), 13.42",Dhaka Tribune,https://www.dhakatribune.com/business/economy/250711/bangladesh-to-procure-3.36-million-mmbtu-lng-from,,2020-23
+151,added,(whole row),,"AOT Trading AG (Switzerland), 13.069",UNB,https://unb.com.bd/category/Bangladesh/cabinet-committee-approves-4-proposals-including-lng-import/75564,,2020-23
+152,added,(whole row),,"Total (France), not found",S&P Global Commodity Insights,https://www.spglobal.com/commodity-insights/en/news-research/latest-news/lng/013122-bangladesh-resumes-spot-lng-imports-after-hiatus,,2020-23
+153,added,(whole row),,"Vitol Asia Pte Ltd (Singapore), 29.7",bdnews24.com,https://bdnews24.com/economy/bangladesh-to-buy-lng-from-vitol-with-global-prices-soaring,,2020-23
+154,added,(whole row),,"not found, not found",The Financial Express,https://thefinancialexpress.com.bd/trade/spot-market-lng-imports-rise-on-gas-shortage-1649558767,,2020-23
+155,added,(whole row),,"not found, not found",The Business Standard,https://www.tbsnews.net/bangladesh/energy/warmer-temperatures-low-gas-production-push-govt-towards-spot-lng-purchase-408570,,2020-23
+156,added,(whole row),,"not found, 35",The Business Standard,https://www.tbsnews.net/bangladesh/energy/warmer-temperatures-low-gas-production-push-govt-towards-spot-lng-purchase-408570,,2020-23
+157,added,(whole row),,"not found, not found",The Financial Express,https://thefinancialexpress.com.bd/trade/bangladesh-to-expand-lng-sourcing-amid-energy-dearth-1652410398,,2020-23
+158,added,(whole row),,"Vitol (Vitol Group / Vitol Asia; TBS says 'Swiss company Vitol'), 16.1",The Business Standard,https://www.tbsnews.net/bangladesh/energy/govt-buy-another-cargo-lng-spot-market-592286,,2020-23
+159,added,(whole row),,"Excelerate Energy LP (US), 13.9",BSS,https://www.bssnews.net/news-flash/131156,,2020-23
+160,added,(whole row),,"Gunvor Singapore Pte Ltd (Singapore), 14.87",The Financial Express,https://thefinancialexpress.com.bd/trade/vitol-asia-to-supply-lone-nov-spot-lng,,2020-23
+161,added,(whole row),,"TotalEnergies Gas & Power Ltd (Switzerland), 16.34",Jago News 24 (English),https://www.jagonews24.com/en/biz-econ/news/71496,,2020-23

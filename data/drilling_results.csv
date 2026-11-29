@@ -1,0 +1,25 @@
+item,value,unit,note,source,source_date,url
+bapex_3wells_cost,7.29,BDT billion,"Begumganj-5, Begumganj-6, Sunetra-2",Bonik Barta,2026-07-24,https://en.bonikbarta.com/bangladesh/OewuTAziIIdRX1Pa
+bapex_3wells_expected_output,35.0,mmcfd,combined expected output of the 3 wells,Bonik Barta,2026-07-24,https://en.bonikbarta.com/bangladesh/OewuTAziIIdRX1Pa
+plan2025_34wells_cost,50.0,BDT billion,"""exceed 50 billion taka"" for 34 wells (9 workover, 5 exploration by Bapex; 20 by tender)",The Business Standard,2025-01-27,https://www.tbsnews.net/bangladesh/energy/govt-aims-320mmcfd-new-gas-34-wells-year-1053316
+plan2025_34wells_target,320.0,mmcfd,target output of the 34 wells,The Business Standard,2025-01-27,https://www.tbsnews.net/bangladesh/energy/govt-aims-320mmcfd-new-gas-34-wells-year-1053316
+programme_wells_completed_jul2026,29.0,wells,15 new + 14 workover,The Financial Express,2026-07-08,https://thefinancialexpress.com.bd/trade/flagship-gas-drilling-programme-misses-production-target
+programme_gas_added_jul2026,126.0,mmcfd,added to supply; DPP target 353 mmcfd,The Financial Express,2026-07-08,https://thefinancialexpress.com.bd/trade/flagship-gas-drilling-programme-misses-production-target
+programme_unconnected_jul2026,77.0,mmcfd,confirmed but unused for lack of pipelines,The Financial Express,2026-07-08,https://thefinancialexpress.com.bd/trade/flagship-gas-drilling-programme-misses-production-target
+programme_wells_completed_nov2025,20.0,wells,of 50 planned,Prothom Alo,2025-11-02,https://en.prothomalo.com/bangladesh/4197eow67u
+programme_potential_nov2025,210.0,mmcfd,potential from 20 completed wells,Prothom Alo,2025-11-02,https://en.prothomalo.com/bangladesh/4197eow67u
+programme_added_nov2025,90.0,mmcfd,actually added to grid,Prothom Alo,2025-11-02,https://en.prothomalo.com/bangladesh/4197eow67u
+national_production_2017,2.7,bcf per day,domestic production,Prothom Alo,2025-08-24,https://en.prothomalo.com/bangladesh/v754zrbcxs
+national_production_2025,1.8,bcf per day,domestic production,Prothom Alo,2025-08-24,https://en.prothomalo.com/bangladesh/v754zrbcxs
+remaining_reserves,8.0,tcf,Petrobangla 2023-24 assessment,Prothom Alo,2025-08-24,https://en.prothomalo.com/bangladesh/v754zrbcxs
+domestic_gas_cost,4.0,Tk per unit,"""domestic gas at Tk4 per unit"" vs LNG Tk70-71; unit not stated - per m3 inferred from context (matches BAPEX margin of Tk4 per m3, Dhaka Tribune 20 Jul 2023)",The Business Standard,2025-01-27,https://www.tbsnews.net/bangladesh/energy/govt-aims-320mmcfd-new-gas-34-wells-year-1053316
+lng_budget_fy26,579.28,BDT billion,LNG imports budget FY2025-26 (115 cargoes),Bonik Barta,2025-09-27,https://en.bonikbarta.com/business/GhvsuSyHdEovnsMx
+exploration_budget_fy26,11.29,BDT billion,exploration and drilling budget FY2025-26,Bonik Barta,2025-09-27,https://en.bonikbarta.com/business/GhvsuSyHdEovnsMx
+domestic_gas_cost_avg,6.07,Tk per m3,average cost of domestically produced gas (industry insiders / Petrobangla),Daily Observer,2026-07-19,https://observerbd.com/news/584008
+lead_workover_beanibazar1,2.6,months,"""started digging the abandoned well on September 10"" (2022); gas to national grid 28 Nov 2022",UNB,2022-11-27,https://unb.com.bd/category/Bangladesh/abandoned-beanibazar-well-to-add-8mmcfd-gas-to-national-grid-from-monday/105433
+lead_workover_sylhet7,3.5,months,"workover July 2024 (day not stated); test connection 4 Nov 2024; 3-4 months",Dhaka Tribune,2024-11-04,https://www.dhakatribune.com/bangladesh/power-energy/364186/8-million-cubic-feet-gas-added-to-national-grid
+lead_development_srikail5,5.5,months,"""drilling officially started Sunday (September 28)"" 2025 (Bonik Barta); grid supply from 14-15 Mar 2026, test from 10 Mar (FE 15 Mar 2026: https://thefinancialexpress.com.bd/trade/national-grid-receiving-80mmcfd-gas-from-srikail-fifth-well-1)",Bonik Barta / The Financial Express,2025-09-29,https://en.bonikbarta.com/bangladesh/b9Qq6MxRCN1xSJxv
+lead_development_titas28_trial,,months,"not found: drilling start only as planned (27 Nov 2025, Observer); trial supply from about mid-July 2026; actual start not verified, so not used",Observer / Dhaka Tribune,2026-09-19,https://www.dhakatribune.com/bangladesh/nation/420209/12.5mmcfd-gas-added-to-national-grid-from-titas
+lead_development_titas28_formal,,months,"not found: formal supply about 19 Sep 2026 but actual drilling start not verified, so not used",Dhaka Tribune,2026-09-19,https://www.dhakatribune.com/bangladesh/nation/420209/12.5mmcfd-gas-added-to-national-grid-from-titas
+lead_exploration_sylhet10_max,38.0,months,"upper bound: drilling began June 2023 (Daily Star: ""Sinopec had started the drilling in June"", https://www.thedailystar.net/environment/natural-resources/energy/news/oil-reserve-found-sylhet-10-gas-well-3491141); supplying gas by 26 Aug 2026 (BSS); exact first-gas date not found",Daily Star / BSS,2026-08-26,https://www.bssnews.net/special-stories/418198
+pipeline_bhola_extra,36.0,months,"""about 3 years to bring the gas from Bhola to Dhaka through a pipeline"" (state minister)",Ittefaq,2023-05-22,https://en.ittefaq.com.bd/5433/Ilisha-1-country%E2%80%99s-29th-gas-field-Nasrul-Hamid

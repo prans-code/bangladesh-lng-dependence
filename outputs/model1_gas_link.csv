@@ -1,0 +1,8 @@
+item,value,note
+intercept,5.411490790310812,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+ttf_slope,0.6196946152595108,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+war_effect,3.9901366219424754,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+crisis_effect,4.972351565634085,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+r_squared,0.8569967340308449,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+rows,129.0,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"
+meetings,82.0,"spot price (US$/MMBtu) = intercept + ttf_slope x TTF at delivery (+ war_effect in war months); WLS by cargoes, clustered by meeting, 2020-2026"

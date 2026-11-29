@@ -1,0 +1,33 @@
+supplier_as_logged,supplier_group,entity_country,us_company,note
+Aramco Trading Singapore Pte Ltd,Aramco Trading,Singapore,No,Country added from other rows
+Aramco Trading Singapore Pte Ltd (Singapore),Aramco Trading,Singapore,No,
+BP Singapore Pte Ltd (Singapore),BP,Singapore,No,
+Blackcube International Ltd (UK),Blackcube International,UK,No,
+Darab Inc (US),Darab Inc,US,Yes,US-registered; track record not verified (see log note)
+Excelerate Energy (US),Excelerate Energy,US,Yes,
+Excelerate Energy LP (US),Excelerate Energy,US,Yes,
+"Global Fuel Supplies Pte Ltd (Australia), via Plentitude Energy (Malaysia)",Global Fuel Supplies,Australia,No,Supplied via Plentitude Energy (Malaysia)
+Gunvor,Gunvor,Not reported,No,2021 reference rows; entity not reported
+Gunvor Singapore Pte Ltd (Singapore),Gunvor,Singapore,No,
+Gunvor USA LLC (US),Gunvor,US,Yes,US subsidiary; 117-cargo long-term deal
+"JERA Co., Inc. (Japan)",JERA,Japan,No,
+Maxwell International SPC (Oman),Maxwell International,Oman,No,
+Mind Mingle LLC (country not reported),Mind Mingle,Not reported,Not reported,Country not reported in sources
+Not reported ('two cargoes from Singapore'),Not reported,Singapore,Not reported,
+OQ Trading International (Oman),OQ Trading,Oman,No,
+POSCO International (2 cargoes) / TotalEnergies (1) – which supplier took which window not reported,POSCO International / TotalEnergies,Not reported,No,Split between two suppliers not reported
+POSCO International / TotalEnergies (see row above),POSCO International / TotalEnergies,Not reported,No,Split between two suppliers not reported
+POSCO International Corporation (South Korea),POSCO International,South Korea,No,
+PetroChina International (Singapore) Pte Ltd,PetroChina International,Singapore,No,
+Posco International (South Korea),POSCO International,South Korea,No,
+Posco International Corporation (South Korea),POSCO International,South Korea,No,
+QatarEnergy Trading LLC (Qatar),QatarEnergy,Qatar,No,
+SOCAR Trading SA (Switzerland),SOCAR Trading,Switzerland,No,
+TotalEnergies (France),TotalEnergies,France,No,
+TotalEnergies Gas & Power Ltd,TotalEnergies,Not reported,No,
+TotalEnergies Gas & Power Ltd (Switzerland),TotalEnergies,Switzerland,No,
+TotalEnergies Gas & Power Ltd (UK),TotalEnergies,UK,No,
+Vitol,Vitol,Not reported,No,
+Vitol Asia Pte Ltd,Vitol,Singapore,No,Country added from other rows
+Vitol Asia Pte Ltd (Singapore),Vitol,Singapore,No,
+Zhenyu Shipping Company Ltd (Hong Kong),Zhenyu Shipping,Hong Kong,No,
