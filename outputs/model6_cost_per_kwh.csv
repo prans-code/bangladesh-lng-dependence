@@ -1,0 +1,15 @@
+option,kind,low,high
+"Solar, open auctions Dec 2024-Mar 2025 (range)",tariff or cost reported,7.49,9.29
+"Solar, 12 contracts signed May 2026",tariff or cost reported,7.8,7.8
+"Solar, earlier unsolicited deals",tariff or cost reported,13.29,13.29
+"Coal, Matarbari benchmark (2025)",tariff or cost reported,6.93,6.93
+"Coal, imported plants FY2023-24 (Payra to Rampal)",tariff or cost reported,10.66,13.78
+"Coal, modelled at US$85/t coal (BigMint 2026)",tariff or cost reported,7.5,7.5
+"Gas plant on domestic gas, fuel (BPDB, Aug 2026)",tariff or cost reported,2.91,2.91
+"LNG-fired, fuel only - long-term contract, central 2029 (US$9.76)",fuel only (floor),6.17,8.44
+"LNG-fired, fuel only - spot, central 2029 (TTF US$12.5) (US$13.16)",fuel only (floor),8.31,11.38
+"LNG-fired, fuel only - long-term contract, high oil 2029 (US$16.50)",fuel only (floor),10.43,14.27
+"LNG-fired, fuel only - spot, 2021-22-style crisis (US$30.28)",fuel only (floor),19.13,26.18
+BNEF levelised: gas combined cycle (2023),levelised (outside check),8.8,11.6
+BNEF levelised: solar (2023),levelised (outside check),9.7,13.5
+BNEF levelised: coal (2023),levelised (outside check),11.0,15.0

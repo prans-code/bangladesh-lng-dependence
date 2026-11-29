@@ -1,0 +1,2 @@
+World Bank WDI, PA.NUS.FCRF 'Official exchange rate (LCU per US$, period average)', Bangladesh. Downloaded 6 Oct 2026 from https://api.worldbank.org/v2/country/BGD/indicator/PA.NUS.FCRF?format=json&per_page=100
+Last updated: 2026-07-13

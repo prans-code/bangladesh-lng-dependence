@@ -1,0 +1,18 @@
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Excel's temporary lock files (created while a workbook is open)
+~$*
+# Windows / OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+run_log.txt
+
+# Signature images: never upload
+report/*signature*.png
+report/sig.png
+

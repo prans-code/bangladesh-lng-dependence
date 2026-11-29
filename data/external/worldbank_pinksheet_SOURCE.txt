@@ -1,0 +1,13 @@
+Source: World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars
+Download URL: https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Landing page: https://www.worldbank.org/en/research/commodity-markets
+Downloaded: 7 November 2026 (workbook states "Updated on November 03, 2026"); first downloaded 5 October 2026 (workbook "Updated on October 02, 2026")
+Raw copy: data/sweep/raw/2026-11/CMO-Historical-Data-Monthly.xlsx (earlier copy: data/sweep/raw/CMO-Historical-Data-Monthly.xlsx) (sheet "Monthly Prices")
+Columns extracted (workbook header -> CSV column):
+  "Liquefied natural gas, Japan" ($/mmbtu) -> lng_japan_usd_mmbtu  [LNG import price, cif; workbook note: recent two months' averages are estimates]
+  "Natural gas, Europe" ($/mmbtu) -> ttf_usd_mmbtu  [workbook note: from April 2015, Netherlands TTF]
+  "Natural gas, US" ($/mmbtu) -> henry_hub_usd_mmbtu  [spot price at Henry Hub, Louisiana]
+  "Crude oil, Brent" ($/bbl) -> brent_usd_bbl  [UK Brent 38 API]
+Period: 2018-01 to 2026-10. Values copied unchanged; no estimation or interpolation.
+Revision note: the workbook's own "Mismatch Details" sheet flags 2026M07 "Liquefied natural gas, Japan" as a value mismatch (current 13.85 vs previously uploaded 11.8). Aug and Sep 2026 LNG Japan values are World Bank estimates and may be revised.
+Revision, 7 November 2026: the November workbook revises September 2026 "Liquefied natural gas, Japan" from 14.25 to 16.26 (the October workbook had marked it an estimate) and adds October 2026 (LNG Japan 16.59, TTF 28.5, Henry Hub 2.96, Brent 125). No other value from 2018-01 to 2026-09 changed. Sep and Oct 2026 LNG Japan values are World Bank estimates and may be revised.

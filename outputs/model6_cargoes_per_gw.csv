@@ -1,0 +1,9 @@
+source,plant factor,LNG plant displaced,TWh a year,cargoes a year,US$ m a year at central spot
+Solar,BPDB actual 13%,modern combined cycle (54%),1.14,2.21,94.68
+Solar,BPDB actual 13%,fleet average FY2024-25 (39.5%),1.14,3.02,129.54
+Solar,national grid FY2024-25 20%,modern combined cycle (54%),1.74,3.38,144.73
+Solar,national grid FY2024-25 20%,fleet average FY2024-25 (39.5%),1.74,4.62,198.02
+Coal,Rampal FY2024-25 actual 47%,modern combined cycle (54%),4.08,7.91,338.96
+Coal,Rampal FY2024-25 actual 47%,fleet average FY2024-25 (39.5%),4.08,10.82,463.78
+Coal,Payra FY2024-25 actual 73%,modern combined cycle (54%),6.38,12.37,530.45
+Coal,Payra FY2024-25 actual 73%,fleet average FY2024-25 (39.5%),6.38,16.93,725.78

@@ -1,0 +1,24 @@
+fiscal_year,item,value,unit,source,source_date,url,note
+FY2022-23,blended_cost,19.09,Tk per m3,The Financial Express,2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2023-24,blended_cost,23.85,Tk per m3,The Financial Express,2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2024-25,blended_cost,29.39,Tk per m3,The Financial Express (mid-year estimate),2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2025-26,blended_cost_budget_est,27.59,Tk per m3,Bonik Barta (budget estimate),2025-09-27,https://en.bonikbarta.com/business/GhvsuSyHdEovnsMx,
+FY2022-23,avg_sale_price,11.91,Tk per m3,The Financial Express,2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2023-24,avg_sale_price,22.87,Tk per m3,The Financial Express,2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2024-25,avg_sale_price,22.87,Tk per m3,The Financial Express (mid-year estimate),2025-01-23,https://thefinancialexpress.com.bd/trade/lng-subsidies-set-to-go-ballooning-this-fiscal-yr,
+FY2025-26,avg_sale_price_budget_est,22.93,Tk per m3,Bonik Barta (budget estimate),2025-09-27,https://en.bonikbarta.com/business/GhvsuSyHdEovnsMx,
+FY2026-27 Q1,blended_cost,46.4,Tk per m3,The Business Standard,2026-09-23,https://www.tbsnews.net/economy/energy/lng-subsidy-hits-tk10300cr-first-three-months-fy27-1554111,TBS: 'blended average cost'; not defined in the article; Petrobangla's comparable series is domestic + imported (Daily Observer 19 Jul 2026). Not an LNG-only cost
+FY2026-27 Q1,avg_sale_price,23.9,Tk per m3,The Business Standard,2026-09-23,https://www.tbsnews.net/economy/energy/lng-subsidy-hits-tk10300cr-first-three-months-fy27-1554111,
+FY2024-25,domestic_production,19.6,bcm,Asia News Network (The Daily Star),2026-07-30,https://asianews.network/bangladesh-government-braces-for-costly-lng-future/,
+FY2024-25,lng_imports,7.98,bcm,Asia News Network (The Daily Star),2026-07-30,https://asianews.network/bangladesh-government-braces-for-costly-lng-future/,
+FY2025-26 (10 months),domestic_production,14.84,bcm,Asia News Network (The Daily Star),2026-07-30,https://asianews.network/bangladesh-government-braces-for-costly-lng-future/,
+FY2025-26 (10 months),lng_imports,7.89,bcm,Asia News Network (The Daily Star),2026-07-30,https://asianews.network/bangladesh-government-braces-for-costly-lng-future/,
+FY2025-26,blended_cost,31.65,Tk per m3,Daily Observer (Petrobangla calculations),2026-07-19,https://observerbd.com/news/584008,"average purchase cost, domestic + imported, Petrobangla calculations"
+FY2025-26,avg_sale_price,23.63,Tk per m3,Daily Observer (Petrobangla calculations),2026-07-19,https://observerbd.com/news/584008,deficit Tk 8.02 per m3
+FY2025-26 Q3 (Jan-Mar 2026),blended_cost,27.64,Tk per m3,Daily Observer (Petrobangla calculations),2026-07-19,https://observerbd.com/news/584008,before the March 2026 shock
+FY2025-26 Q4 (Apr-Jun 2026),blended_cost,45.79,Tk per m3,Daily Observer (Petrobangla calculations),2026-07-19,https://observerbd.com/news/584008,after the March 2026 shock
+2026,domestic_gas_cost,6.07,Tk per m3,Daily Observer (Petrobangla calculations),2026-07-19,https://observerbd.com/news/584008,average cost of domestically produced gas (industry insiders / Petrobangla)
+FY2025-26,blended_cost_berc_claim,28.78,Tk per m3,The Business Standard (BERC hearing),2025-10-06,https://www.tbsnews.net/bangladesh/balanced-gas-price-will-be-ensured-berc-1254256,"conflict recorded, not used: claim made early in the year; Daily Observer 31.65 (Petrobangla calculations, Jul 2026) used"
+FY2025-26,avg_sale_price_berc_claim,22.93,Tk per m3,The Business Standard (BERC hearing),2025-10-06,https://www.tbsnews.net/bangladesh/balanced-gas-price-will-be-ensured-berc-1254256,"conflict recorded, not used"
+FY2021-22,gas_sold,28.67,bcm,The Business Standard (via CPD),2023-01-19,https://cpd-power-energy-study.com/?p=1907,"""Gas sold 28,667.92 million cubic metres""; cross-check: HCU consumption 1,001.18 Bcf = 28.35 bcm"
+FY2015-16 to FY2021-22,blended_cost_and_avg_sale_price,,Tk per m3,not found,2026-10-07,,"searched 7 Oct 2026: only BERC hearing claims and tariff levels on given dates were found, not fiscal-year averages; Petrobangla annual reports could not be opened"

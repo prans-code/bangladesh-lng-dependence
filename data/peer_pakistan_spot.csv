@@ -1,0 +1,27 @@
+delivery_month,buyer,seller,cargoes,price_low,price_high,status,source,source_date,url,note
+2021-05,PLL,not named,1,7.6945,7.6945,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-05,PLL,not named,1,6.70,6.70,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-05,PLL,not named,1,6.825,6.825,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-05,PLL,not named,1,6.925,6.925,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-05,PSO,not named,1,9.3494,9.3494,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-07,PSO,not named,1,12.6789,12.6789,bought,The Nation,2021-08-30,https://nation.com.pk/30-Aug-2021/pso-spot-purchases-prices-of-lng-much-higher-than-pll,research summary of page; spot-check
+2021-09,PLL,not named,4,15.2,15.5,accepted,Dawn,2021-09-02,https://www.dawn.com/news/1643997,"""ranged between $15.2 and $15.5""; individual prices not reported"
+2021-10,PLL,Total,1,17.1449,17.1449,awarded,Dawn,2021-09-02,https://www.dawn.com/news/1643997,delivery 17-18 Oct 2021
+2021-11,PLL,Total,1,17.5350,17.5350,awarded,Dawn,2021-09-02,https://www.dawn.com/news/1643997,delivery 16-17 Nov 2021
+2021-11,PLL,Qatar Petroleum,1,30.65,30.65,accepted,The Express Tribune,2021-11-07,https://tribune.com.pk/story/2328251,delivery 26-27 Nov 2021
+2022-03,PLL,Qatar Petroleum Trading,1,25.12,25.12,accepted,ProPakistani,2022-02-23,https://propakistani.pk/2022/02/23/pakistan-to-pay-a-huge-price-for-lng-cargo-from-qatar/,delivery 10-11 Mar 2022
+2022-05,PLL,TotalEnergies,1,29.67,29.67,awarded,S&P Global Platts,2022-04-22,https://www.spglobal.com/energy/en/news-research/latest-news/lng/042222-pakistan-lng-awards-cargo-contracts-to-quench-surging-power-demand,delivery 1-2 May 2022
+2022-05,PLL,QatarEnergy Trading (conflict: TotalEnergies per The News),1,24.15,24.15,awarded,S&P Global Platts,2022-04-22,https://www.spglobal.com/energy/en/news-research/latest-news/lng/042222-pakistan-lng-awards-cargo-contracts-to-quench-surging-power-demand,seller conflict recorded
+2022-05,PLL,Vitol,1,31.778,34.778,accepted (Dawn); not listed by Platts,Dawn / The News,2022-04-22,https://www.dawn.com/news/1686185,conflict: $31.778 (Dawn) vs $34.778 (The News 952208); award not confirmed by Platts
+2022-05,PLL,TotalEnergies,1,26.87,26.87,awarded,S&P Global Platts / Dawn,2022-04-22,https://www.spglobal.com/energy/en/news-research/latest-news/lng/042222-pakistan-lng-awards-cargo-contracts-to-quench-surging-power-demand,delivery 27-28 May 2022
+2022-06,PLL,QatarEnergy Trading,1,27.65,27.67,awarded,S&P Global Platts / The News,2022-04-22,https://www.spglobal.com/energy/en/news-research/latest-news/lng/042222-pakistan-lng-awards-cargo-contracts-to-quench-surging-power-demand,conflict: $27.65 (Platts/Dawn) vs $27.67 (The News)
+2022-06,PLL,TotalEnergies,1,29.04,29.04,awarded,S&P Global Platts / Dawn,2022-04-22,https://www.spglobal.com/energy/en/news-research/latest-news/lng/042222-pakistan-lng-awards-cargo-contracts-to-quench-surging-power-demand,delivery 15-17 Jun 2022 (sources differ on days)
+2023-12,PLL,Vitol,1,15.97,15.97,awarded,The Express Tribune (Reuters),2023-10-06,https://tribune.com.pk/story/2439495,delivery 7-8 Dec 2023
+2024-01,PLL,OQ Trading,1,17.95,18.46,awarded,The Frontier Post / The News,2023-11-28,https://thefrontierpost.com/pakistan-buys-lng-cargo-at-premium-rate-to-tackle-gas-shortfall/,conflict: bid $18.46 (The News 1132159) vs $17.95 paid (Frontier Post)
+2026-04,PLL,TotalEnergies,1,18.4,18.88,approved,Aaj News / Pakistan Today,2026-04-25,https://english.aaj.tv/news/330457456,conflict: $18.88 (Aaj; Dawn 1994734) vs $18.4 after negotiation (Pakistan Today; Dawn 1994972)
+2026-06,PLL,BP Singapore (conflict: Profit 1 Jul 2026 lists the June spot cargo as BW Helios / Oman supplier),1,19.1337,19.1337,awarded,The News,2026-06-05,https://www.thenews.pk/print/1418981-pakistan-secures-5th-lng-cargo-since-march-amid-tight-market,delivery 6-7 Jun 2026; seller conflict recorded: https://profit.pakistantoday.com.pk/2026/07/01/pakistan-secures-eighth-lng-cargo-since-april-as-bp-singapore-wins-spot-tender
+2026-07,PLL,BP Singapore,1,16.7372,16.7372,awarded,Arab News,2026-06-30,https://www.arabnews.com/node/2649148,"window 30 Jun-4 Jul 2026; dated by arrival on 4 Jul (Profit, 1 Jul 2026)"
+2026-07,PLL,TotalEnergies,1,17.37,17.37,awarded,The Nation,2026-07-16,https://www.nation.com.pk/16-Jul-2026/cost-pakistan-s-spot-lng-imports-jumps-amid-war-tensions,delivery 10-11 Jul 2026
+2026-07,PLL,BP Singapore,1,18.2345,18.2345,awarded,Profit (Pakistan Today),2026-07-11,https://profit.pakistantoday.com.pk/2026/07/11/bp-singapore-wins-pakistans-latest-spot-lng-tender-with-dollar1823mmbtu-bid,delivery 15-16 Jul 2026
+2026-07,PLL,PetroChina,1,20.6999,20.6999,awarded,Geo.tv / The Nation,2026-07-16,https://www.geo.tv/latest/674051,delivery 21-22 Jul 2026
+2026-07,PLL,TotalEnergies,1,21.88,21.88,awarded,Business Recorder,2026-07-21,https://www.brecorder.com/news/40431009,delivery 27-28 Jul 2026; only bidder

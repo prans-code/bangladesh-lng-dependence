@@ -1,0 +1,43 @@
+name,value,unit,source,note
+cargo_mmbtu_spot,3258000,MMBtu per cargo,"BSS 11 Jan 2026: 48 spot cargoes = 156,364,225 MMBtu (2025)",official 2025 average for spot cargoes
+cargo_mmbtu_longterm,3185000,MMBtu per cargo,"BSS 11 Jan 2026: QatarEnergy 40 cargoes = 127,391,359 MMBtu (2025)",official 2025 average for long-term cargoes
+cargo_mmbtu_all,3218000,MMBtu per cargo,"BSS 11 Jan 2026: 109 cargoes = 350,766,440 MMBtu (2025)",official 2025 average all cargoes
+cargo_mmbtu_rounded,3360000,MMBtu per cargo,"TBS Jan 2026, RPGCL officials: 'nearly 33.60 lakh MMBtu'",sensitivity only (4.4% above official 2025 average)
+fx_bdt_per_usd,122.92,Tk per US$,"Bangladesh Bank weighted average rate, 4 Oct 2026",base exchange rate
+heat_mmbtu_per_mcf_consumption,1.036,MMBtu per thousand cubic feet,"EIA Monthly Energy Review Table A4 (gas consumption, 2025)",used for Bangladesh gas volumes
+heat_mmbtu_per_mcf_us_exports,1.009,MMBtu per thousand cubic feet,"EIA Monthly Energy Review Table A4 (gas exports, 2025)",used for US export volumes only
+m3_per_mmbtu,27.3,cubic metres per MMBtu,derived from 1.036 MMBtu per Mcf and 35.3147 cubic feet per m3,physical conversion
+shock_date,2026-03-01,date,"US-Israel war on Iran began 28 Feb 2026; QatarEnergy halted production 2 Mar and declared force majeure 4 Mar (sweep: Argus, Reuters, TBS)",war period starts March 2026
+new_contract_start,2026-01-01,date,"FE 20 Nov 2025: new QatarEnergy, OQ, Excelerate deals start 2026",
+qatar_2017_slope,0.1265,share of Brent,FE 26 Dec 2023,3-month average Brent
+qatar_2017_const,0.50,US$ per MMBtu,FE 26 Dec 2023,
+qatar_2026_slope,0.1320,share of Brent,FE 20 Nov 2025,constant not reported (taken as 0)
+oq_old_slope,0.119,share of Brent,FE 26 Dec 2023,
+oq_old_const,0.40,US$ per MMBtu,FE 26 Dec 2023,
+oq_new_slope,0.1335,share of Brent,FE 20 Nov 2025,
+oq_new_const,0.50,US$ per MMBtu,"FE 20 Nov 2025 ('0.50 US cents', read as US$)",
+excelerate_slope,0.1335,share of Brent,FE 20 Nov 2025,
+excelerate_const,0.30,US$ per MMBtu,"FE 20 Nov 2025 ('0.30 US cents', read as US$)",
+terminal_capacity_mtpa,7.5,million tonnes per year,GIIGNL Annual Report 2026: 3.8 Mtpa per FSRU (Excelerate and Summit),nameplate; Excelerate 10-K peak 690 mmcfd each
+lng_imports_2025_mt,7.0,million tonnes,GIIGNL Annual Report 2026,93% of nameplate
+lead_months_approval_to_delivery,1,months,median of 91 spot cargoes with a parseable delivery window (Cargo Log),used when a delivery window is not reported
+total_cargoes_per_year,109,cargoes,"BSS, 11 Jan 2026 (2025 actual)","held flat to FY2029-30; 115 (FY2025-26 budget, Bonik Barta 27 Sep 2025) as sensitivity"
+longterm_cargoes_per_year,86,cargoes,"The Financial Express, 20 Nov 2025",QatarEnergy 2017 40 + OQ old 16 + new 2026 contracts 30
+crisis_ttf_threshold,20,"US$ per MMBtu (TTF, monthly)",study definition from World Bank Pink Sheet TTF,more than 3x the 2018-19 TTF average (US$6.24); gives Sep 2021-Jan 2023
+ttf_low,11.0,US$ per MMBtu,"World Bank CMO April 2026, Table 1 (2024 actual, Natural gas Europe)","low gas case from 2027, flat"
+ttf_central_2026,19.0,US$ per MMBtu,"World Bank Commodity Markets Outlook, October 2026 (2026 forecast, Natural gas Europe)","used only for 2026 months not yet observed (Nov-Dec 2026; Jan-Oct actual from Pink Sheet). Was 15.0 (CMO April 2026) until 7 Nov 2026"
+ttf_central_2027,17.5,US$ per MMBtu,"World Bank Commodity Markets Outlook, October 2026 (2027 forecast, Natural gas Europe)","central case 2027. Was 12.0 (CMO April 2026) until 7 Nov 2026"
+ttf_central_2028,12.5,US$ per MMBtu,"World Bank Commodity Markets Outlook, October 2026 (2028 forecast, Natural gas Europe)","central case, held flat 2028-2030 (no official forecast beyond 2028: study assumption)"
+ttf_high,32.1,US$ per MMBtu,Model 1: average TTF at delivery of spot cargoes in the 2021-22 gas crisis,high gas case from 2027 = a repeat of the 2021-22 crisis; crisis effect applied
+gunvor_hh_slope,1.21,x Henry Hub,"TBS, 10 Aug 2026; Cargo Price Log",Gunvor USA price from 2029
+gunvor_const,5.2,US$ per MMBtu,"TBS, 10 Aug 2026; Cargo Price Log",
+gunvor_cargoes_2026,5,cargoes,"The Daily Observer, 13 Aug 2026 (purchase committee, 12 Aug 2026; 117 cargoes 2026-2038)","JKM + US$0.0875"
+gunvor_cargoes_2027,6,cargoes,"The Daily Observer, 13 Aug 2026 (purchase committee, 12 Aug 2026; 117 cargoes 2026-2038)","JKM + US$0.0875"
+gunvor_cargoes_2028_jkm,3,cargoes,"The Daily Observer, 13 Aug 2026 (purchase committee, 12 Aug 2026; 117 cargoes 2026-2038)","JKM + US$0.0875"
+gunvor_cargoes_2028_hh,3,cargoes,"The Daily Observer, 13 Aug 2026 (purchase committee, 12 Aug 2026; 117 cargoes 2026-2038)","Henry Hub-linked"
+gunvor_cargoes_2029_2038,10,cargoes a year,"The Daily Observer, 13 Aug 2026 (purchase committee, 12 Aug 2026; 117 cargoes 2026-2038)","conflict: Prothom Alo, 29 Jul 2026: 78 cargoes, six a year 2026-2039 (sensitivity). Replaces us_linked_cargoes_per_year = 9 (even spread), 7 Nov 2026"
+longterm_2025_actual,61,cargoes,"BSS, 11 Jan 2026",2025 actual mix: 61 long-term + 48 spot
+spot_2025_actual,48,cargoes,"BSS, 11 Jan 2026",conflict: 49 in later FE/BSS reports
+mmbtu_per_tonne_implied,50.1,MMBtu per tonne LNG,derived: 350.8 m MMBtu (BSS 2025) / 7.0 Mt (GIIGNL 2025),for terminal-capacity check only
+fx_depr_trend,0.0458,share per year,World Bank WDI PA.NUS.FCRF: 2015-2025 average (77.95 -> 121.92),trend path
+fx_depr_fast,0.0751,share per year,World Bank WDI PA.NUS.FCRF: 2020-2025 average (84.87 -> 121.92),fast path

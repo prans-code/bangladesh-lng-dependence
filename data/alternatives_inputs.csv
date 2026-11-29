@@ -1,0 +1,63 @@
+name,value,unit,source,url,note
+eff_gas_ccgt,0.54,share (gross),World Bank - PID P128012,https://ewsdata.rightsindevelopment.org/files/documents/12/WB-P128012_QvIpXNk.pdf,modern combined cycle in Bangladesh (Ghorashal 4 after repowering); World Bank benchmark 60%
+eff_gas_fleet_old,0.34,share,World Bank - PID Siddhirganj Power Project Additional Financing (P154127),https://ewsdata.rightsindevelopment.org/files/documents/27/WB-P154127_TfelWrx.pdf,conflict: World Bank 2014 says ~30% for BPDB fleet
+eff_coal_matarbari,0.42,share,World Coal - Bangladesh to build ultra super critical power plant,https://www.worldcoal.com/power/13082014/Bangladesh-to-build-ultra-super-critical-power-plant-1199/,planned design efficiency
+eff_coal_older,0.34,share,World Coal - Bangladesh to build ultra super critical power plant,https://www.worldcoal.com/power/13082014/Bangladesh-to-build-ultra-super-critical-power-plant-1199/,as of 2014
+cf_solar_bpdb,0.13,plant factor,Bonik Barta - BPDB's plant factor drops to 30%,https://en.bonikbarta.com/business/zfq7Sz7LWjh0xY7s/,BPDB FY2023-24 actual
+cf_solar_irena_global,0.17,capacity factor,IRENA - Renewable Power Generation Costs in 2024 (Summary),https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf,IRENA 2024 global weighted average (reference)
+cf_gas_bpdb,0.32,plant factor,Bonik Barta - BPDB's plant factor drops to 30%,https://en.bonikbarta.com/business/zfq7Sz7LWjh0xY7s/,BPDB FY2023-24 actual
+solar_tariff_open_bid_avg,8.27,US cents per kWh,The Business Standard,https://www.tbsnews.net/bangladesh/energy/solar-tariff-open-bidding-slashes-costs-new-projects-over-third-1251121,range 7.49-9.29; unsolicited deals 13.29
+solar_tariff_open_bid_low,7.49,US cents per kWh,The Business Standard,https://www.tbsnews.net/bangladesh/energy/solar-tariff-open-bidding-slashes-costs-new-projects-over-third-1251121,
+solar_tariff_open_bid_high,9.29,US cents per kWh,The Business Standard,https://www.tbsnews.net/bangladesh/energy/solar-tariff-open-bidding-slashes-costs-new-projects-over-third-1251121,
+solar_tariff_unsolicited,13.29,US cents per kWh,The Business Standard,https://www.tbsnews.net/bangladesh/energy/solar-tariff-open-bidding-slashes-costs-new-projects-over-third-1251121,earlier negotiated deals
+solar_tariff_signed_2026,7.8,US cents per kWh,Daily Ittefaq English,https://en.ittefaq.com.bd/16630/govt.-inks-deal-with-12-ipps-for-918-mw-power,"12 projects, 918 MW, May 2026 (Tk 9.12)"
+coal_tariff_matarbari_tk,8.45,Tk per kWh,The Daily Star,https://www.thedailystar.net/business/news/govt-sets-benchmark-power-tariff-coal-fired-plants-3883511,benchmark set Apr 2025 (fuel 5.84 + capacity 2.61)
+coal_tariff_payra_tk,11.83,Tk per kWh,The Daily Star (PDB annual report),https://www.thedailystar.net/business/news/govt-sets-benchmark-power-tariff-coal-fired-plants-3883511,FY2023-24 BPDB annual report
+coal_tariff_adani_tk,14.88,Tk per kWh,The Daily Star (PDB annual report),https://www.thedailystar.net/business/news/govt-sets-benchmark-power-tariff-coal-fired-plants-3883511,FY2023-24
+coal_tariff_rampal_tk,15.29,Tk per kWh,The Daily Star (PDB annual report),https://www.thedailystar.net/business/news/govt-sets-benchmark-power-tariff-coal-fired-plants-3883511,FY2023-24; conflict 19.87 (2023 report)
+coal_cost_bigmint_usd,0.075,US$ per kWh,BigMint - Bangladesh gas-to-coal switching accelerates,https://www.bigmint.co/insights/detail/bangladesh-gas-to-coal-switching-accelerates-q2cy26-coal-imports-to-surge-40-y-o-y-749382,"BigMint modelled, Indonesian 4200 coal at US$85/t delivered, May 2026"
+gas_domestic_cost_tk,3.58,Tk per kWh,Daily Observer,https://observerbd.com/news/588681,"BPDB gas plants on domestic-priced gas, Aug 2026"
+bpdb_avg_gen_cost_tk_fy25,12.34,Tk per kWh,Prothom Alo English (PDB data),https://en.prothomalo.com/amp/story/bangladesh/00fsa9wn5e,"all sources, FY2024-25"
+lcoe_bnef_ccgt_low,88.0,US$ per MWh,BloombergNEF press release,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,"BNEF 2023, Bangladesh"
+lcoe_bnef_ccgt_high,116.0,US$ per MWh,BloombergNEF press release,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,
+lcoe_bnef_solar_low,97.0,US$ per MWh,BloombergNEF press release - Solar soon to be the most affordable electricity source for Bangladesh,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,"BNEF 2023, Bangladesh"
+lcoe_bnef_solar_high,135.0,US$ per MWh,BloombergNEF press release - Solar soon to be the most affordable electricity source for Bangladesh,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,
+lcoe_bnef_coal_low,110.0,US$ per MWh,BloombergNEF press release,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,"BNEF 2023, Bangladesh"
+lcoe_bnef_coal_high,150.0,US$ per MWh,BloombergNEF press release,https://about.bnef.com/insights/clean-energy/solar-soon-to-be-the-most-affordable-electricity-source-for-bangladesh-report/,
+ef_gas_kg_per_tj,56100.0,kg CO2 per TJ,"2006 IPCC Guidelines for National GHG Inventories, Vol.2 Ch.2 Stationary Combustion",https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf,IPCC 2006 default
+ef_coal_subbit_kg_per_tj,96100.0,kg CO2 per TJ,"2006 IPCC Guidelines, Vol.2 Ch.2",https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf,IPCC 2006 default (Payra burns sub-bituminous/bituminous)
+grid_ef_firm_g_per_kwh,502.0,g CO2 per kWh,UNFCCC / IFI - Harmonized Grid Emission Factor data set,https://unfccc.int/sites/default/files/resource/Harmonized_Grid_Emission_factor_data_set.pdf,UNFCCC harmonised IFI dataset
+land_acres_per_mwp,3.5,acres per MWp,IGC (International Growth Centre) - Bangladesh policy memo on renewable energy,https://www.theigc.org/sites/default/files/2023-09/Bangladesh%20policy%20memo%20on%20renwable%20energy_0.pdf,IGC 2023
+vre_grid_limit_share,0.2,share of generation,CPD - Presentation on Interim Government's EPSMP 2026-2050,https://cpd.org.bd/resources/2026/01/Presentation_Interim-Governments-EPSMP.pdf,CPD statement Jan 2026
+re_installed_mw_min,1559.0,MW,Kuwait Times - Bangladesh rolls out rooftop solar sops,https://kuwaittimes.com/article/49076/business/bangladesh-rolls-out-rooftop-solar-sops-to-tackle-energy-crunch/,"conflict: 1,559-1,781 MW across sources"
+re_installed_mw_max,1781.09,MW,The Financial Express (UNB),https://thefinancialexpress.com.bd/trade/target-to-generate-30pc-of-electricity-from-renewables-by-2040,
+re_target_2030_share,0.2,share of demand,The Financial Express (UNB) - Target to generate 30pc of electricity from renewables by 2040,https://thefinancialexpress.com.bd/trade/target-to-generate-30pc-of-electricity-from-renewables-by-2040,RE Policy 2025; 30% by 2040 (TBS: 2041)
+battery_projects_mw,150.0,MW (over),"The Daily Star (op-ed, Maruf and Hasan) - A case for mainstreaming battery energy storage in Bangladesh",https://online92.thedailystar.net/opinion/views/news/case-mainstreaming-battery-energy-storage-bangladesh-4184531,"initiated, May 2026; no storage target in RE Policy 2025"
+reserve_margin,0.613,share,The Daily Star (op-ed) - A case for mainstreaming battery energy storage,https://online92.thedailystar.net/opinion/views/news/case-mainstreaming-battery-energy-storage-bangladesh-4184531,"installed 27,424 MW vs max demand 17,000 MW (2026)"
+capacity_charges_tk_bn_fy25,420.0,Tk billion,Prothom Alo English,https://en.prothomalo.com/amp/story/bangladesh/00fsa9wn5e,FY2024-25
+gas_demand_mmcfd,3800.0,mmcfd,Prothom Alo English (Energy Minister Iqbal Hassan Mahmood),https://en.prothomalo.com/bangladesh/parliament/zt6gjklixu,"widely cited; Petrobangla FY27 projection 3,875"
+gas_supply_mmcfd_aug2026,2339.0,mmcfd,Daily Observer,https://observerbd.com/news/590671,"28 Aug 2026; other 2025-26 figures 2,170-2,900"
+gas_to_power_mmcfd_aug2026,934.3,mmcfd,Daily Observer (Petrobangla data),https://observerbd.com/news/588681,"vs 2,524.9 needed, 15-16 Aug 2026"
+gas_power_need_mmcfd_aug2026,2524.9,mmcfd,Daily Observer (Petrobangla data),https://observerbd.com/news/588681,
+loadshedding_mw_peak_2026,3671.0,MW,Daily Observer,https://observerbd.com/news/587300,9 Aug 2026
+dcci_output_loss_tk_cr_day_max,2387.0,Tk crore per day,The Daily Star citing DCCI (Taskeen Ahmed),https://www.thedailystar.net/business/economy/news/energy-crisis-costs-industry-tk-2387cr-daily-4252926,"DCCI 14 Sep 2026; Tk 1,074 crore/day at 55% capacity"
+gen_rampal_fy24_kwh,3450000000.0,kWh,Bonik Barta (30 Jun 2025),https://en.bonikbarta.com/business/VSk0hoQcm0GPUNgc,"Rampal 1,320 MW output FY2023-24; PPAs assume 85% plant factor (M Tamim, BUET)"
+gen_payra_fy24_kwh,7540000000.0,kWh,Bonik Barta (30 Jun 2025),https://en.bonikbarta.com/business/VSk0hoQcm0GPUNgc,"Payra 1,320 MW output FY2023-24"
+coal_unit_mw,1320.0,MW,Bonik Barta (30 Jun 2025),https://en.bonikbarta.com/business/VSk0hoQcm0GPUNgc,capacity of each plant
+wb_industry_growth_fy26,2.0,% growth,"World Bank Bangladesh Development Update, 6 Oct 2026 (via The Daily Star)",https://www.thedailystar.net/business/news/banking-rot-energy-crisis-choke-growth-wb-4291786,industrial output grew 2% in FY2025-26 and contracted in Q3; GDP growth 3.4% FY26 and FY27; World Bank does not isolate the energy shortage's effect
+bpdb25_gas_gen_mkwh,44613.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Energy Generation by Fuel Type'",,"national net generation from gas, FY2024-25"
+bpdb25_coal_gen_mkwh,27040.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Energy Generation by Fuel Type'",,
+bpdb25_solar_gen_mkwh,1222.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Energy Generation by Fuel Type'",,
+bpdb25_total_gen_mkwh,101187.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Energy Generation by Fuel Type'",,system total net generation
+bpdb25_capacity_mw,27414.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Installed Capacity by Fuel Type'",,installed capacity incl. imports
+bpdb25_gas_capacity_mw,11794.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Installed Capacity by Fuel Type'",,43.02%
+bpdb25_coal_capacity_mw,5683.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Installed Capacity by Fuel Type'",,20.73%
+bpdb25_solar_capacity_mw,702.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), 'Installed Capacity by Fuel Type'",,solar PV share of capacity
+bpdb25_payra_mw,1244.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Joint Venture: BCPCL)",,
+bpdb25_payra_mkwh,7937.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Joint Venture: BCPCL)",,
+bpdb25_rampal_mw,1234.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Joint Venture: BIFPCL)",,
+bpdb25_rampal_mkwh,5031.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Joint Venture: BIFPCL)",,
+bpdb25_matarbari_mw,1150.0,MW,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Public)",,
+bpdb25_matarbari_mkwh,3684.0,million kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), plant-wise net generation table (Public)",,
+bpdb25_public_plant_factor,0.361,share,"BPDB Annual Report 2024-25 (data/sweep/raw), key statistics table",,annual plant factor of public sector plants (38.97% FY24)
+bpdb25_gen_cost_tk,11.83,Tk per kWh,"BPDB Annual Report 2024-25 (data/sweep/raw), key statistics table",,"per unit generation cost, public & private"

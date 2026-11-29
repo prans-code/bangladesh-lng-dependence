@@ -1,0 +1,5 @@
+item,value,unit
+premium_normal,2.5956945121951205,US$ per MMBtu over contract price at delivery
+premium_war,8.883037499999999,US$ per MMBtu over contract price at delivery
+premium_war_low,6.234298590855354,US$ per MMBtu over contract price at delivery
+premium_war_high,11.705417503159566,US$ per MMBtu over contract price at delivery

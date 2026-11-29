@@ -1,0 +1,8 @@
+item,value,unit,source_name,source_url,date,note
+population,169828911,people,BBS Population and Housing Census 2022 (adjusted figure as reported),https://en.prothomalo.com/bangladesh/wgpr02t2yu,6 Feb 2023,"latest official count; population has grown since, so per-person figures are slightly overstated"
+budget_total_fy2026_27,938000,Tk crore,The Daily Star,https://www.thedailystar.net/business/bangladesh-budget-2026-27/news/education-health-outlay-rise-63-4195931,11 Jun 2026,proposed budget
+budget_health_fy2026_27,62852,Tk crore,The Daily Star,https://www.thedailystar.net/business/bangladesh-budget-2026-27/news/education-health-outlay-rise-63-4195931,11 Jun 2026,conflict: TBS reports Tk 69409 crore (next row); both shown as a range
+budget_health_fy2026_27_alt,69409,Tk crore,The Business Standard,https://www.tbsnews.net/economy/budget/govt-eyes-overhaul-healthcare-system-doubles-health-budget-tk69409cr-1460261,11 Jun 2026,conflict with The Daily Star (Tk 62852 crore); definitions of the health budget may differ
+budget_education_fy2026_27,122495,Tk crore,The Daily Star,https://www.thedailystar.net/business/bangladesh-budget-2026-27/news/education-health-outlay-rise-63-4195931,11 Jun 2026,proposed
+lng_subsidy_allocated_fy2025_26,6000,Tk crore,The Daily Star,https://online92.thedailystar.net/business/bangladesh-budget-2026-27/news/subsidy-burden-set-rise-power-fertiliser-4191526,6 Jun 2026,"article adds that a further Tk 14,000 crore may be needed"
+household_gas_double_burner,1080,Tk per month,Jago News 24 (BERC order of 5 Jun 2022),https://www.jagonews24.com/en/national/news/62155,5 Jun 2022,"latest approved non-metered double-burner rate found; no later approved change found as of 11 Oct 2026 (unverified as current)"

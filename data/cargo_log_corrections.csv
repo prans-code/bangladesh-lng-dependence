@@ -1,0 +1,16 @@
+id,field,new_value,source_name,source_url,note
+89,Price (US$/MMBtu),17.16,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,Vitol 8-9 Jun 2026; Daily Star says 'about $18' (conflict recorded)
+89,Delivery window,8-9 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,
+90,Price (US$/MMBtu),17.36,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,BP 9-10 Jun 2026
+90,Delivery window,9-10 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,
+91,Price (US$/MMBtu),17.24,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,Gunvor 14-15 Jun 2026
+91,Delivery window,14-15 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-moves-to-buy-seven-spot-lng-cargoes-in-june,
+95,Price (US$/MMBtu),18.68,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,BP 26-27 Jun 2026
+95,Delivery window,26-27 Jun 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,
+96,Price (US$/MMBtu),18.64,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,TotalEnergies 30 Jun-1 Jul 2026; row split: second cargo added as addition A10
+96,No. of cargoes,1,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,
+96,Delivery window,30 Jun-1 Jul 2026,The Financial Express,https://thefinancialexpress.com.bd/trade/govt-to-buy-2-more-lng-cargoes-from-spot-market-in-july,
+120,Date,2026-09-13,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,44th purchase committee held Sunday 13 Sep 2026 (log had 20 Sep)
+121,Date,2026-09-13,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,
+122,Date,2026-09-13,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,
+123,Date,2026-09-13,The Financial Express; The Daily Star,https://thefinancialexpress.com.bd/trade/govt-okays-purchase-of-nine-more-lng-cargoes,
