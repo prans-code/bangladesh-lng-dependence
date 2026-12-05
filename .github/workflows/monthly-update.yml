@@ -1,0 +1,45 @@
+name: Monthly latest-prices update
+
+# Runs on the 5th of each month (06:00 UTC, 12:00 in Dhaka), or by hand from the Actions tab.
+# 1. Downloads the newest oil and gas prices and runs them through the report's formulas.
+# 2. Writes a short change note and lists possible new LNG purchase approvals (Google Gemini, free tier).
+# 3. Saves the updated panel figures, and opens a GitHub issue with the cargo list (GitHub emails it to you).
+# It never changes the report's data, models or figures.
+on:
+  schedule:
+    - cron: "0 6 5 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas openpyxl
+      - name: Latest prices
+        run: python scripts/update_live.py
+      - name: Change note and cargo scout (AI)
+        id: ai
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/ai_monthly.py
+      - name: Save the updated figures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live dashboards/live.js
+          git diff --cached --quiet || git commit -m "Monthly latest-prices update"
+          git push
+      - name: Open an issue with possible new cargoes
+        if: steps.ai.outputs.scout_found != '' && steps.ai.outputs.scout_found != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Cargo scout: possible new LNG approvals ($(date +'%B %Y'))" --body-file data/live/cargo_scout.md

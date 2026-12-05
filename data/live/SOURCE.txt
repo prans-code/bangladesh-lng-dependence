@@ -1,4 +1,4 @@
-Downloaded 05 December 2026 by scripts/update_live.py.
+Downloaded 5 December 2026 by scripts/update_live.py.
 Brent: FRED MCOILBRENTEU (https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU).
 Gas prices: World Bank Pink Sheet monthly workbook (https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx), workbook 'Updated on December 02, 2026'.
 Brent uses FRED where published, else the World Bank value for the same month.

@@ -132,6 +132,8 @@ dfn{font-style:normal;border-bottom:1px dotted var(--muted);cursor:help}
 .live .kicker{color:var(--base)}
 .live-dek{font:400 16px/1.5 var(--f-read);color:var(--ink-2)}
 .live .note{font-size:12.5px;color:var(--muted)}
+.live-ai{display:grid;gap:4px;font:400 16px/1.5 var(--f-read);color:var(--ink);border-left:3px solid var(--base);padding:2px 0 2px 12px;max-width:75ch}
+.live-ai .lab{font-size:11.5px}
 .live-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
 .lt{display:grid;gap:2px;align-content:start;background:var(--bg);border-radius:6px;padding:12px 14px}
 .lt .k{font-size:13px;color:var(--muted)}.lt b{font:600 30px/1.1 var(--f-display);color:var(--ink)}
@@ -281,6 +283,7 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
         <h2 id="liveH">This month's prices, run through the report's models</h2>
         <p class="live-dek">Not part of the report: the report's own figures stay as they were on 7 November 2026.</p>
       </div>
+      <p class="live-ai" id="liveAi" hidden><span class="lab" id="liveAiBy"></span><span id="liveAiTxt"></span></p>
       <div class="live-grid">
         <div class="lt"><span class="k">Brent oil, <span data-l="mon"></span></span><b class="num" data-l="brent"></b><span class="e">US$ a barrel</span><div class="spark" id="spBrent"></div></div>
         <div class="lt"><span class="k">European gas (TTF), <span data-l="mon"></span></span><b class="num" data-l="ttf"></b><span class="e">US$ per MMBtu</span><div class="spark" id="spTtf"></div></div>
@@ -1042,6 +1045,7 @@ function renderLive(){if(!L)return;const mon=new Date(L.data_month+"-01").toLoca
   set("loss",EV?`Tk ${fmt(Math.round(perPerson(L.loss_tk_crore)/10)*10)}`:`Tk ${fmt(L.loss_tk_crore)} cr`);
   set("lossE",EV?`a person, if these prices held for a year (Tk ${fmt(L.loss_tk_crore)} crore in all)`:`a year that gas sale prices (Tk 23.90 per m³) would not recover`);
   $("liveNote").textContent=`Data to ${mon}, updated ${upd}. Same formulas as the report: current supply plan of 86 contract and 23 spot cargoes; contract gas priced on the last three months' Brent; taka at the report's Tk 122.92 per US$. Brent: FRED. Gas: World Bank Pink Sheet (updated ${L.pink_sheet_updated}).`;
+  if(L.note){$("liveAiTxt").textContent=L.note;$("liveAiBy").textContent=L.note_by==="template"?"This month":"This month · written by AI (Google Gemini), every number checked against the figures below";$("liveAi").hidden=false}
   spark("spBrent",L.series.month,L.series.brent,"a barrel");spark("spTtf",L.series.month,L.series.ttf,"per MMBtu");$("liveSec").hidden=false}
 
 /* ---------- household share ---------- */
