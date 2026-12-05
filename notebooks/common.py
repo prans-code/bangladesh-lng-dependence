@@ -38,7 +38,7 @@ NEW_CONTRACT_START = A("new_contract_start")
 
 # ---------------------------------------------------------------- prices
 def brent_monthly(through="2030-12-01"):
-    """Frozen monthly Brent (FRED copy in data/external). Run scripts/refresh_data.py to update it."""
+    """Frozen monthly Brent (FRED copy in data/external). To update it, replace the CSV with a newer download from FRED."""
     b = pd.read_csv(EXT / "brent_monthly_FRED_MCOILBRENTEU.csv")
     b.columns = ["month", "brent"]
     b["month"] = pd.to_datetime(b["month"])
