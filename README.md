@@ -4,7 +4,7 @@
 
 BBA internship report by Prangon Sarwar, Institute of Business Administration (IBA), University of Dhaka. Internship at the American Chamber of Commerce in Bangladesh (AmCham Bangladesh), 1 September – 28 October 2026. Report submitted 16 November 2026; data last refreshed 7 November 2026.
 
-**[Read the full report (PDF)](report/LNG_Internship_Report_Prangon_Sarwar_public.pdf)** · **[Interactive dashboard](dashboards/lng_dashboard.html)** (download the file and open it in a web browser)
+**[Read the full report (PDF)](report/LNG_Internship_Report_Prangon_Sarwar_public.pdf)** · **[Open the interactive dashboard](https://prans-code.github.io/bangladesh-lng-dependence/dashboards/lng_dashboard.html)**
 
 After March 2026, the spot price Bangladesh paid for LNG rose by US$6.29/MMBtu relative to the contract price, and the FY2029–30 import bill ranges from US$3.0 bn to US$6.4 bn depending on the oil price. Six models built on public data show where the exposure sits.
 
