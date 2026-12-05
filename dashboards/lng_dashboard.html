@@ -78,10 +78,12 @@ dfn{font-style:normal;border-bottom:1px dotted var(--muted);cursor:help}
 .flow{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-11}}
 .war-on .routes-read b#rdMark,.war-on .routes-read b#rdShip{color:var(--hot)}
 .kicker{font:600 12.5px var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--hot)}
-.hero h1{font-size:clamp(34px,4.2vw,58px);font-weight:600}
+.hero h1{font-size:clamp(40px,5.4vw,74px);font-weight:700;line-height:1}
 .hero h1 em{font-style:normal;color:var(--hot)}
 .hero .dek{font:400 clamp(18px,2vw,21px)/1.5 var(--f-read);color:var(--ink-2);max-width:62ch}
 .byline{font-size:13px;color:var(--muted)}
+#famSec{scroll-margin-top:110px}
+.famgo{justify-self:start;font-size:15px;padding:10px 18px}
 .scrolly{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start;padding-bottom:40px}
 .steps{display:grid;gap:0;padding-bottom:30vh}
 .step{min-height:78vh;display:flex;align-items:center}
@@ -111,6 +113,7 @@ dfn{font-style:normal;border-bottom:1px dotted var(--muted);cursor:help}
   .stage-h .t{font-size:17px}
   .steps{padding-bottom:10vh}
   .step{min-height:70vh;align-items:flex-start;padding-top:8vh}
+  .step{position:relative;z-index:6}
   .step .card{background:var(--bg);padding:16px;border:1px solid var(--line);border-top-width:2px;border-radius:4px;box-shadow:0 4px 18px rgba(15,30,43,.08)}
   .step p{font-size:17px}
 }
@@ -134,6 +137,9 @@ dfn{font-style:normal;border-bottom:1px dotted var(--muted);cursor:help}
 .mhead h2{font-size:clamp(34px,4.6vw,54px)}
 .answer{font:400 clamp(19px,2.1vw,23px)/1.5 var(--f-read);color:var(--ink);max-width:60ch}
 .answer strong{color:var(--hot);font-weight:600}
+details.how{border-top:1px solid var(--line);padding-block:14px 4px}
+details.how summary{font:600 14px var(--f-ui);color:var(--ink-2);list-style-position:inside}
+details.how[open] summary{margin-bottom:14px}
 .howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;counter-reset:s}
 .howto div{display:grid;gap:6px;align-content:start;font-size:15px;color:var(--ink-2)}
 .howto div b{font:600 13px var(--f-ui);color:var(--ink);letter-spacing:.06em;text-transform:uppercase}
@@ -241,6 +247,7 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
           <b class="num" id="meter">Tk 0</b>
           <span class="mnote">on LNG imports, at the 2025 average of US$3.88 billion a year (BSS, 11 January 2026). That is about <span class="ev">Tk 15,100</span><span class="ex">US$123</span> a second, and a ship every 3 days and 8 hours.</span>
         </div>
+        <button type="button" class="btn primary famgo" data-go-fam>What does it cost your household? →</button>
         <p class="byline">Prangon Sarwar · BBA internship report, IBA, University of Dhaka · Data to 7 November 2026 · Not an AmCham publication</p>
       </div>
       <figure class="routes">
@@ -350,11 +357,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <h2>Did Bangladesh overpay for spot gas in the war?</h2>
       <p class="answer">Yes. From March 2026 spot cargoes cost <strong>US$8.88</strong> per MMBtu more than contract gas, against US$2.60 before. <span class="ev">On a typical ship that is about US$29 million extra, or Tk 356 crore.</span><span class="ex">Over 32 priced cargoes that is US$926 million.</span> Most of the markup was regional: Pakistan paid about the same in the same months.</p>
     </div>
-    <div class="howto">
-      <div><b>Collect every price</b>133 spot cargoes (129 priced records) from 82 government purchase meetings, September 2020 to October 2026, from news reports of each approval.</div>
-      <div><b>Compare like with like</b>Each cargo against what contract gas cost in the month it was delivered, using the published contract formula.</div>
-      <div><b>Test the result</b>Each purchase meeting counts as one decision. Five other ways of measuring all show a war-time rise of US$4.96–7.77.</div>
-    </div>
     <div class="viz">
       <div class="controls"><h3 style="flex:1;min-width:min(100%,260px)">How much more spot gas cost, by period</h3>
         <div class="ctl"><span id="l1">Compared with</span><div class="seg" role="group" aria-labelledby="l1" id="seg1"><button type="button" data-v="contract" id="m1c">Contract gas</button><button type="button" data-v="ttf" id="m1t">European gas price</button></div></div></div>
@@ -374,6 +376,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
         <div data-fb="m1"></div>
       </div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>Collect every price</b>133 spot cargoes (129 priced records) from 82 government purchase meetings, September 2020 to October 2026, from news reports of each approval.</div>
+      <div><b>Compare like with like</b>Each cargo against what contract gas cost in the month it was delivered, using the published contract formula.</div>
+      <div><b>Test the result</b>Each purchase meeting counts as one decision. Five other ways of measuring all show a war-time rise of US$4.96–7.77.</div>
+    </div></details>
   </section>
 
   <!-- MODEL 2 -->
@@ -382,11 +390,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <span class="kicker">Model 2 · The import bill</span>
       <h2>What will LNG imports cost each year to FY2029–30?</h2>
       <p class="answer">About <strong>US$3.6 billion</strong> a year by FY2029–30 if oil follows the US government's forecast, between US$3.0 and 6.4 billion in the low and high cases. <span class="ev">That is about Tk 2,600 a year for every person.</span><span class="ex">Each US$10 on the oil price moves the yearly bill by about US$447 million.</span></p>
-    </div>
-    <div class="howto">
-      <div><b>Price every cargo</b>Contract cargoes use their published formulas; spot cargoes use the markup measured in Model 1.</div>
-      <div><b>Run three oil paths</b>Low: pre-war prices. Central: the US Energy Information Administration's October 2026 outlook. High: the war peak.</div>
-      <div><b>Change the mix</b>Compare the current plan with the 2025 mix, more US gas, or contracts only.</div>
     </div>
     <div class="viz">
       <h3>The yearly LNG bill</h3>
@@ -407,6 +410,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       </div>
       <div class="basis"><span class="lab">What this rests on</span><ul><li>Contract formulas from the published deals; oil prices from FRED and the World Bank.</li><li>Central path: EIA Short-Term Energy Outlook, October 2026, held at its end-2027 level afterwards.</li><li>Low and high cases are stress tests built from real prices, not forecasts.</li></ul></div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>Price every cargo</b>Contract cargoes use their published formulas; spot cargoes use the markup measured in Model 1.</div>
+      <div><b>Run three oil paths</b>Low: pre-war prices. Central: the US Energy Information Administration's October 2026 outlook. High: the war peak.</div>
+      <div><b>Change the mix</b>Compare the current plan with the 2025 mix, more US gas, or contracts only.</div>
+    </div></details>
   </section>
 
   <!-- MODEL 3 -->
@@ -415,11 +424,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <span class="kicker">Model 3 · Who pays</span>
       <h2>How big is the loss on gas, and who covers it?</h2>
       <p class="answer">Gas sells at Tk 23.90 per cubic metre, well below its cost. The budget covered a third to a half of the loss in recent years. In the central case the yearly loss on LNG reaches <strong>Tk 22,000 crore</strong> by FY2029–30<span class="ev">, about Tk 1,295 for every person</span>.</p>
-    </div>
-    <div class="howto">
-      <div><b>Rebuild the loss</b>Cost per unit minus sale price, multiplied by gas sold, from Petrobangla and Hydrocarbon Unit figures.</div>
-      <div><b>Compare with the subsidy</b>Set the rebuilt loss beside the subsidy the budget actually allocated each year.</div>
-      <div><b>Project it forward</b>Use Model 2's bill with three paths for the taka: flat, and falling 4.6% or 7.5% a year.</div>
     </div>
     <div class="grid2">
       <div class="viz"><h3>So far: subsidy against the real loss</h3>
@@ -441,6 +445,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
         <div data-fb="m3"></div></div>
       <div class="basis"><span class="lab">What this rests on</span><ul><li>Petrobangla cost and price series, FY2022–23 to FY2025–26; Hydrocarbon Unit gas consumption.</li><li>Subsidy figures as reported in the press, shown as ranges where sources differ.</li><li>Earlier years cannot be rebuilt: yearly cost and price averages were not found.</li></ul></div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>Rebuild the loss</b>Cost per unit minus sale price, multiplied by gas sold, from Petrobangla and Hydrocarbon Unit figures.</div>
+      <div><b>Compare with the subsidy</b>Set the rebuilt loss beside the subsidy the budget actually allocated each year.</div>
+      <div><b>Project it forward</b>Use Model 2's bill with three paths for the taka: flat, and falling 4.6% or 7.5% a year.</div>
+    </div></details>
   </section>
 
   <!-- MODEL 4 -->
@@ -449,11 +459,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <span class="kicker">Model 4 · US LNG and trade</span>
       <h2>Does buying US LNG help Bangladesh, or the US trade figures?</h2>
       <p class="answer">Mostly the trade figures. US LNG covered <strong>6.4%</strong> of the 2025 US goods deficit with Bangladesh. With the terminals nearly full, most extra US cargoes would replace other cargoes instead of adding gas.</p>
-    </div>
-    <div class="howto">
-      <div><b>Count the US cargoes</b>About 18 US-origin cargoes reached Bangladesh in 2025 (EIA), worth about US$452 million.</div>
-      <div><b>Compare with the deficit</b>The US goods deficit with Bangladesh was US$7,079 million in 2025 (US Census Bureau).</div>
-      <div><b>Test the pledge</b>Check a US$1 billion a year purchase pledge against the free space at the terminals.</div>
     </div>
     <div class="viz">
       <h3>What a US LNG pledge would do</h3>
@@ -464,6 +469,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <p class="note">Scaled from Model 4: US$1 billion buys about 41 cargoes; the terminals have room for about 8 more a year. Each US cargo replacing spot saves about US$6.7 million; replacing a contract cargo costs about US$1.7 million more (FY2029–30, central case).</p>
       <div data-fb="m4"></div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>Count the US cargoes</b>About 18 US-origin cargoes reached Bangladesh in 2025 (EIA), worth about US$452 million.</div>
+      <div><b>Compare with the deficit</b>The US goods deficit with Bangladesh was US$7,079 million in 2025 (US Census Bureau).</div>
+      <div><b>Test the pledge</b>Check a US$1 billion a year purchase pledge against the free space at the terminals.</div>
+    </div></details>
   </section>
 
   <!-- MODEL 5 -->
@@ -472,11 +483,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <span class="kicker">Model 5 · Drilling at home</span>
       <h2>Is it cheaper to produce gas at home?</h2>
       <p class="answer">Yes, by a wide margin. A typical new well delivers gas at about <strong>US$2.95</strong> per MMBtu against US$10.52–25.38 for spot LNG, and repays its cost in about 1.3 years. Even if output falls as fast as in one field in ten, it costs less than half the cheapest LNG.</p>
-    </div>
-    <div class="howto">
-      <div><b>Cost a typical well</b>From the cost and output of the 2025 government drilling programme.</div>
-      <div><b>Use real decline rates</b>How fast output falls, measured from official field-by-field data, FY2015–16 to FY2024–25.</div>
-      <div><b>Allow for the wait</b>Add the months before first gas, from recorded Bangladeshi wells, and test 12 bad-luck cases.</div>
     </div>
     <div class="viz">
       <h3>Cost of gas, US$ per MMBtu</h3>
@@ -493,6 +499,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
         <div class="fact"><b>US$321 million a year</b><span>is the value of 77 <dfn data-def="mmcfd">mmcfd</dfn> of gas already found but not yet connected</span></div>
         <div data-fb="m5"></div></div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>Cost a typical well</b>From the cost and output of the 2025 government drilling programme.</div>
+      <div><b>Use real decline rates</b>How fast output falls, measured from official field-by-field data, FY2015–16 to FY2024–25.</div>
+      <div><b>Allow for the wait</b>Add the months before first gas, from recorded Bangladeshi wells, and test 12 bad-luck cases.</div>
+    </div></details>
   </section>
 
   <!-- MODEL 6 -->
@@ -502,11 +514,6 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <h2>What else could keep the lights on?</h2>
       <p class="answer">Signed solar power costs <strong>7.8 US cents</strong> per <dfn data-def="kwh">unit</dfn>, less than the fuel alone for power from spot LNG (8.3–11.4 cents). Each gigawatt of solar replaces 2.2–4.6 LNG ships a year.</p>
     </div>
-    <div class="howto">
-      <div><b>See where gas goes</b>Power plants use 41% of gas, industry 36%, homes 11% and fertiliser 6% (Hydrocarbon Unit, FY2024–25).</div>
-      <div><b>Cost each source</b>Use signed tariffs and reported costs for solar, coal and gas power.</div>
-      <div><b>Give LNG the benefit of the doubt</b>LNG power is costed on fuel alone, its cheapest possible basis.</div>
-    </div>
     <div class="viz">
       <h3>Cost of one unit of electricity, US cents</h3>
       <div class="ctl"><span id="l6">Show</span><div class="seg" role="group" aria-labelledby="l6" id="seg6"><button type="button" data-v="all" id="m6a">All sources</button><button type="button" data-v="LNG" id="m6l">LNG</button><button type="button" data-v="Solar" id="m6s">Solar</button><button type="button" data-v="Coal" id="m6c">Coal</button></div></div>
@@ -515,6 +522,12 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       <p class="note">LNG ranges run from a modern plant (54% efficient) to today's fleet average (39.5%). 1 GW of coal replaces 7.9–16.9 cargoes a year but emits about twice the CO₂ per unit of the gas fleet.</p>
       <div data-fb="m6"></div>
     </div>
+    <details class="how"><summary>How this was worked out</summary>
+    <div class="howto">
+      <div><b>See where gas goes</b>Power plants use 41% of gas, industry 36%, homes 11% and fertiliser 6% (Hydrocarbon Unit, FY2024–25).</div>
+      <div><b>Cost each source</b>Use signed tariffs and reported costs for solar, coal and gas power.</div>
+      <div><b>Give LNG the benefit of the doubt</b>LNG power is costed on fuel alone, its cheapest possible basis.</div>
+    </div></details>
   </section>
   </div>
 </div>
@@ -522,6 +535,23 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
 <!-- ===================== TRY IT YOURSELF ===================== -->
 <div role="tabpanel" id="try" aria-labelledby="tab-try" hidden>
   <div class="wrap">
+  <section class="block" id="famSec">
+    <h2>What it means for your household</h2>
+    <p class="lede">Choose your household size, a year and an oil-price path. Each figure is your household's equal share of a national total from the report: everyone's share, not a bill anyone receives.</p>
+    <div class="viz">
+      <div class="controls">
+        <div class="ctl"><label for="famN">People in your household</label><select id="famN"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+        <div class="ctl"><label for="famY">Year</label><select id="famY"><option value="0">FY2026–27</option><option value="1">FY2027–28</option><option value="2">FY2028–29</option><option value="3">FY2029–30</option></select></div>
+        <div class="ctl"><span id="lfo">Oil price</span><div class="seg" role="group" aria-labelledby="lfo" id="segFam"><button type="button" data-v="Low">Low</button><button type="button" data-v="Central">Central</button><button type="button" data-v="High">High</button></div></div>
+      </div>
+      <div class="outs">
+        <div class="out"><span class="k">Your share of the LNG import bill</span><span class="v num" id="famBill"></span><span class="e" id="famBillE"></span></div>
+        <div class="out"><span class="k">Your share of the loss on gas</span><span class="v num" id="famGap"></span><span class="e" id="famGapE"></span></div>
+        <div class="out"><span class="k">That loss equals</span><span class="v num" id="famMon"></span><span class="e">of a household double-burner gas bill (Tk 1,080 a month)</span></div>
+      </div>
+      <p class="note">Import bill: Model 2, current supply plan, spot priced from oil. Loss on gas: Model 3, the part of LNG's cost that gas sale prices do not recover, taka held at Tk 122.92 per US$. Shares use 169.8 million people. The loss is not charged to households directly: the budget covers part of it and the rest is left with Petrobangla, the state gas company (Model 3).</p>
+    </div>
+  </section>
   <section class="block" id="calcSec">
     <h2>Run one year yourself</h2>
     <p class="lede">Move the sliders to see what a year of LNG imports would cost, and how much of that cost the gas price fails to recover. The formulas are the report's own; the starting settings reproduce its central FY2029–30 result.</p>
@@ -777,9 +807,9 @@ function scSub(){
 function scOptions(){
   const {W,H}=dims(),P=D.lngPx;hide();
   const rows=[{k:"New domestic well",v:2.95,c:"--cool"},{k:"New long-term contract (2029)",v:P.contract,c:"--base"},{k:"Spot LNG (2029, low to high)",v:P.central,lo:P.low,hi:P.high,c:"--hot-soft"},{k:"Spot LNG in the 2026 war",v:P.war,c:"--hot"}];
-  const lw=Math.min(210,W*.42),L=lw,R=W-56,rowH=Math.min(64,(H-30)/rows.length),max=27,x=v=>L+v/max*(R-L);
-  rows.forEach((r,i)=>{const y=14+i*rowH+rowH/2,g=el("g",{},gB);
-    T_(gB,L-10,y+4,r.k,{"text-anchor":"end",style:`fill:var(--ink-2);font-size:${W<480?11.5:13}px`});
+  const nar=W<520,lw=nar?4:Math.min(210,W*.42),L=lw,R=W-56,rowH=Math.min(64,(H-30)/rows.length),max=27,x=v=>L+v/max*(R-L);
+  rows.forEach((r,i)=>{const y=14+i*rowH+rowH/2+(nar?8:0),g=el("g",{},gB);
+    if(nar)T_(gB,4,y-rowH*.22-5,r.k,{style:"fill:var(--ink-2);font-size:12.5px"});else T_(gB,L-10,y+4,r.k,{"text-anchor":"end",style:`fill:var(--ink-2);font-size:13px`});
     const rc=el("rect",{x:L,y:y-rowH*.22,height:rowH*.44,width:0,rx:2,fill:css(r.c)},g);setTimeout(()=>tween(800,k=>rc.setAttribute("width",(x(r.v)-L)*k)),200+i*140);
     if(r.lo!=null)el("line",{x1:x(r.lo),x2:x(r.hi),y1:y,y2:y,stroke:css("--ink-2"),"stroke-width":1.5,opacity:.55},g);
     T_(g,(r.hi?x(r.hi):x(r.v))+6,y+4,EV&&i>0?`${(r.v/2.95).toFixed(1)}×`:`${r.v.toFixed(2)}`,{class:"val",style:"fill:var(--ink);font-size:13px;font-weight:500"});
@@ -860,10 +890,10 @@ MODELS.forEach(m=>mio.observe(m));
 /* generic charts */
 function rangeDots(id,rows,{min,max,ticks,labelW}){
   const host=$(id);host.innerHTML="";
-  const W=Math.max(320,Math.round(host.clientWidth||640)),nar=W<560,lw=nar?Math.min(labelW,150):labelW,R=W-64,rowH=34,top=6,H=top+rows.length*rowH+24;
-  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host),x=v=>lw+(v-min)/(max-min)*(R-lw);
+  const W=Math.max(280,Math.round(host.clientWidth||640)),nar=W<560,lw=nar?10:labelW,R=W-(nar?78:64),rowH=nar?50:34,top=6,H=top+rows.length*rowH+24;
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host),x=v=>lw+(v-min)/(max-min)*(R-lw),dy=nar?9:0;
   ticks.forEach(t=>{el("line",{x1:x(t),x2:x(t),y1:top,y2:H-20,class:t===0?"zero":"axis"},svg);txt(svg,x(t),H-6,t,{"text-anchor":"middle"})});
-  rows.forEach((r,i)=>{const y=top+i*rowH+rowH/2;txt(svg,lw-10,y+4,r.label,{"text-anchor":"end",class:"lbl",style:"font-size:12.5px"});
+  rows.forEach((r,i)=>{const y=top+i*rowH+rowH/2+dy;if(nar)txt(svg,2,y-15,r.label,{class:"lbl",style:"font-size:13px"});else txt(svg,lw-10,y+4,r.label,{"text-anchor":"end",class:"lbl",style:"font-size:12.5px"});
     const g=el("g",{},svg);el("rect",{x:0,y:y-rowH/2,width:W,height:rowH,fill:"transparent"},g);
     if(r.lo!=null&&r.lo!==r.hi)el("line",{x1:x(r.lo),x2:x(r.hi),y1:y,y2:y,stroke:css("--ink-2"),"stroke-width":2,"stroke-linecap":"round"},g);
     r.dots.forEach(d=>{const c=el("circle",{cx:x(d.v),cy:y,r:RM?6:0,fill:css(d.c),stroke:css("--paper"),"stroke-width":2},g);if(!RM)tween(400,k=>c.setAttribute("r",6*k))});
@@ -871,19 +901,19 @@ function rangeDots(id,rows,{min,max,ticks,labelW}){
 }
 const prev={};
 function bars(id,vals,{labels,color,fv,maxv,whisk}){
-  const host=$(id),W=Math.max(320,Math.round(host.clientWidth||640)),H=260,L=6,Rr=W-6,Tp=26,B=H-26,bw=(Rr-L)/vals.length,y=v=>B-(v/maxv)*(B-Tp);
+  const host=$(id),W=Math.max(280,Math.round(host.clientWidth||640)),H=260,L=6,Rr=W-6,Tp=26,B=H-26,bw=(Rr-L)/vals.length,y=v=>B-(v/maxv)*(B-Tp);
   let svg=host.querySelector("svg");
   if(!svg){svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host);[.25,.5,.75,1].forEach(f=>el("line",{x1:L,x2:Rr,y1:B-f*(B-Tp),y2:B-f*(B-Tp),class:"axis"},svg));el("line",{x1:L,x2:Rr,y1:B,y2:B,class:"zero"},svg);
-    vals.forEach((v,i)=>{const g=el("g",{"data-i":i},svg);el("rect",{rx:2},g);el("rect",{x:L+i*bw,y:Tp,width:bw,height:B-Tp,fill:"transparent"},g);txt(g,L+i*bw+bw/2,B,"",{"text-anchor":"middle",class:"val",style:"font-size:13px"});txt(svg,L+i*bw+bw/2,H-8,labels[i],{"text-anchor":"middle",style:"font-size:12.5px"})})}
+    vals.forEach((v,i)=>{const g=el("g",{"data-i":i},svg);el("rect",{rx:2},g);el("rect",{x:L+i*bw,y:Tp,width:bw,height:B-Tp,fill:"transparent"},g);txt(g,L+i*bw+bw/2,B,"",{"text-anchor":"middle",class:"val",style:`font-size:${W<480?11.5:13}px`});txt(svg,L+i*bw+bw/2,H-8,labels[i],{"text-anchor":"middle",style:"font-size:12.5px"})})}
   const from=prev[id]||vals.map(()=>0);prev[id]=vals.slice();
   const gs=[...svg.querySelectorAll("g[data-i]")].map((g,i)=>{const n=g.cloneNode(true);g.replaceWith(n);n.querySelector("rect").setAttribute("fill",css(color));hover(n,whisk?whisk(i):`<b>${labels[i]}</b><br>${fv(vals[i])}`);return n});
   tween(550,k=>gs.forEach((g,i)=>{const v=from[i]+(vals[i]-from[i])*k,w=bw*.5,x=L+i*bw+bw*.25,yy=y(v);const r=g.querySelector("rect");r.setAttribute("x",x);r.setAttribute("width",w);r.setAttribute("y",yy);r.setAttribute("height",B-yy);
     const t=g.querySelector("text");t.setAttribute("y",yy-8);t.textContent=fv(v)}));
 }
 function hbars(id,rows,{max,fv}){
-  const host=$(id);host.innerHTML="";const W=Math.max(320,Math.round(host.clientWidth||640)),nar=W<560,lw=nar?150:240,R=W-70,rowH=40,H=rows.length*rowH+10;
+  const host=$(id);host.innerHTML="";const W=Math.max(280,Math.round(host.clientWidth||640)),nar=W<560,lw=nar?2:240,R=W-(nar?96:70),rowH=nar?54:40,H=rows.length*rowH+10;
   const svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host),x=v=>lw+v/max*(R-lw);
-  rows.forEach((r,i)=>{const y=5+i*rowH+rowH/2,g=el("g",{},svg);txt(svg,lw-10,y+4,r.k,{"text-anchor":"end",class:"lbl",style:"font-size:12.5px"});
+  rows.forEach((r,i)=>{const y=5+i*rowH+rowH/2+(nar?9:0),g=el("g",{},svg);if(nar)txt(svg,2,y-17,r.k,{class:"lbl",style:"font-size:13px"});else txt(svg,lw-10,y+4,r.k,{"text-anchor":"end",class:"lbl",style:"font-size:12.5px"});
     const rc=el("rect",{x:lw,y:y-10,height:20,width:0,rx:2,fill:css(r.c)},g);tween(500,k=>rc.setAttribute("width",(x(r.v)-lw)*k));
     if(r.lo!=null)el("line",{x1:x(r.lo),x2:x(r.hi),y1:y,y2:y,stroke:css("--ink-2"),"stroke-width":1.5},g);
     txt(svg,(r.hi!=null?x(r.hi):x(r.v))+6,y+4,fv(r),{class:"val"});el("rect",{x:0,y:y-rowH/2,width:W,height:rowH,fill:"transparent"},g);if(r.tip)hover(g,r.tip)});
@@ -903,14 +933,14 @@ const drawPeer=()=>rangeDots("ch1p",D.peer.map(([m,pl,ph,bd])=>{const d=bd-(pl+p
 const S2={oil:"Central",px:"oil",mix:"A. Current plan"},OILC={Low:"--cool",Central:"--base",High:"--hot-soft"};
 function drawM2(){seg("seg2o",S2.oil);seg("seg2p",S2.px);
   const v=D.mix[`${S2.mix}|${S2.oil}|${S2.px}`],base=D.mix[`A. Current plan|${S2.oil}|${S2.px}`];
-  bars("ch2",v,{labels:D.fy,color:OILC[S2.oil],maxv:8000,fv:n=>EV?`Tk ${fmt(Math.round(perPerson(tkCr(n))/10)*10)}/person`:`US$${(n/1000).toFixed(2)}bn`,
+  bars("ch2",v,{labels:D.fy.map(f=>f.replace("FY","")),color:OILC[S2.oil],maxv:8000,fv:n=>EV?`Tk ${fmt(Math.round(perPerson(tkCr(n))/10)*10)}`:`US$${(n/1000).toFixed(2)}bn`,
     whisk:i=>`<b>${D.fy[i]}</b><br>US$${fmt(v[i])} million<br>Tk ${fmt(tkCr(v[i]))} crore · Tk ${fmt(perPerson(tkCr(v[i])))} a person`});
   const d=v[3]-base[3];
   $("n2").textContent=(EV?"Tk per person a year, at today's exchange rate. ":"US$ billion a year. ")+(S2.mix==="A. Current plan"?`For comparison, 2025 cost US$3.88 billion for 109 cargoes.`:`FY2029–30: ${d>=0?"+":"−"}US$${fmt(Math.abs(d))} million against the current plan in the same case.`);}
 onSeg("seg2o",v=>{S2.oil=v;drawM2()});onSeg("seg2p",v=>{S2.px=v;drawM2()});$("sel2").addEventListener("change",e=>{S2.mix=e.target.value;drawM2()});
 
 /* Model 3 */
-function drawM3a(){const host=$("ch3a");host.innerHTML="";const n=D.sub.length,W=Math.max(320,Math.round(host.clientWidth||600)),H=270,L=40,R=W-6,Tp=14,B=H-28,max=20000,svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host),y=v=>B-(v/max)*(B-Tp),bw=(R-L)/n;
+function drawM3a(){const host=$("ch3a");host.innerHTML="";const n=D.sub.length,W=Math.max(280,Math.round(host.clientWidth||600)),H=270,L=40,R=W-6,Tp=14,B=H-28,max=20000,svg=el("svg",{viewBox:`0 0 ${W} ${H}`},host),y=v=>B-(v/max)*(B-Tp),bw=(R-L)/n;
   [0,5000,10000,15000,20000].forEach(t=>{el("line",{x1:L,x2:R,y1:y(t),y2:y(t),class:t?"axis":"zero"},svg);txt(svg,L-6,y(t)+4,t?t/1000+"k":"0",{"text-anchor":"end"})});
   D.sub.forEach(([fy,lo,hi,gap],i)=>{const cx=L+i*bw+bw/2,w=Math.min(22,bw*.32),g=el("g",{},svg),bx=gap==null?cx-w/2:cx-w-2;
     el("rect",{x:bx,y:y(hi),width:w,height:B-y(hi),rx:2,fill:css("--base")},g);
@@ -950,17 +980,28 @@ function drawM6(){seg("seg6",S6.f);const rows=D.kwh.filter(([k])=>S6.f==="all"||
   rangeDots("ch6",rows.map(([k,lo,hi,c])=>({label:k,lo,hi,dots:lo===hi?[{v:lo,c}]:[{v:lo,c},{v:hi,c}],valTxt:lo===hi?lo.toFixed(1):`${lo.toFixed(1)}–${hi.toFixed(1)}`,tip:`<b>${k}</b><br>${lo===hi?lo.toFixed(2):lo.toFixed(2)+"–"+hi.toFixed(2)} US cents per unit`})),{min:0,max:28,ticks:[0,5,10,15,20,25],labelW:250})}
 onSeg("seg6",v=>{S6.f=v;drawM6()});
 
-let whyDrawn=false;
-function drawWhy(){drawM1();drawPeer();Object.keys(prev).forEach(k=>{$(k).innerHTML="";delete prev[k]});drawM2();drawM3a();drawM3b();drawM4();drawM5();drawM6();whyDrawn=true}
+let whyDrawn=false,whyW=0;
+function drawWhy(){drawM1();drawPeer();Object.keys(prev).forEach(k=>{$(k).innerHTML="";delete prev[k]});drawM2();drawM3a();drawM3b();drawM4();drawM5();drawM6();whyDrawn=true;whyW=document.documentElement.clientWidth}
 function redrawAll(){if(DRAW[cur])setStage(cur,true);if(whyDrawn){drawM2();drawM3b();drawM5()}if(typeof renderCalc==="function")renderCalc()}
 
 /* =================== TABS =================== */
 const tabs=[...document.querySelectorAll('[role="tab"]')];
 function show(id,focus){tabs.forEach(t=>{const on=t.getAttribute("aria-controls")===id;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;$(t.getAttribute("aria-controls")).hidden=!on;if(on&&focus)t.focus()});
-  if(id==="why"&&!whyDrawn)drawWhy();if(id==="story")setStage(cur,true);
+  if(id==="why"&&(!whyDrawn||whyW!==document.documentElement.clientWidth))drawWhy();if(id==="story")setStage(cur,true);
   try{history.replaceState(null,"",id==="story"?location.pathname+location.search:"#view-"+id)}catch(e){}}
 tabs.forEach((t,i)=>{t.addEventListener("click",()=>{show(t.getAttribute("aria-controls"));scrollTo({top:0})});t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const j=(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length;show(tabs[j].getAttribute("aria-controls"),true)}})});
 onSeg("segView",setView);
+
+/* ---------- household share ---------- */
+const SF={oil:"Central"};
+function renderFam(){const n=+$("famN").value,i=+$("famY").value,fy=D.fy[i];seg("segFam",SF.oil);
+  const billCr=tkCr(D.mix[`A. Current plan|${SF.oil}|oil`][i]),gapCr=D.gap.flat[SF.oil][i];
+  const hb=Math.round(perPerson(billCr)*n/10)*10,hg=Math.round(perPerson(gapCr)*n/10)*10;
+  $("famBill").textContent=`Tk ${fmt(hb)}`;$("famBillE").textContent=`a year in ${fy} (national bill Tk ${fmt(Math.round(billCr/100)*100)} crore)`;
+  $("famGap").textContent=`Tk ${fmt(hg)}`;$("famGapE").textContent=`a year in ${fy} (national loss Tk ${fmt(gapCr)} crore)`;
+  $("famMon").textContent=`${(hg/GASBILL).toFixed(1)} months`}
+["famN","famY"].forEach(id=>$(id).addEventListener("change",renderFam));onSeg("segFam",v=>{SF.oil=v;renderFam()});renderFam();
+document.querySelectorAll("[data-go-fam]").forEach(b=>b.addEventListener("click",()=>{show("try");requestAnimationFrame(()=>$("famSec").scrollIntoView({behavior:RM?"auto":"smooth"}))}));
 /* ---------- What-if calculator ---------- */
 const C0={brent:73.94,mode:"oil",prem:2.60,ttf:12.5,war:false,spot:23,fx:122.92,sale:23.9};
 let C={...C0};
