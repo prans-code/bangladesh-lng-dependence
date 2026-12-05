@@ -4,6 +4,14 @@
 
 BBA internship report by Prangon Sarwar, Institute of Business Administration (IBA), University of Dhaka. Internship at the American Chamber of Commerce in Bangladesh (AmCham Bangladesh), 1 September – 28 October 2026. Report submitted 16 November 2026; data last refreshed 7 November 2026.
 
+**[Read the full report (PDF)](report/LNG_Internship_Report_Prangon_Sarwar_public.pdf)** · **[Interactive dashboard](dashboards/lng_dashboard.html)** (download the file and open it in a web browser)
+
+After March 2026, the spot price Bangladesh paid for LNG rose by US$6.29/MMBtu relative to the contract price, and the FY2029–30 import bill ranges from US$3.0 bn to US$6.4 bn depending on the oil price. Six models built on public data show where the exposure sits.
+
+![Spot versus long-term LNG price premium](outputs/figures/model1_chart.png)
+![LNG import bill under oil-price scenarios](outputs/figures/model2_scenarios.png)
+![Subsidy gap](outputs/figures/model3_subsidy.png)
+
 Bangladesh buys liquefied natural gas (LNG: natural gas cooled to a liquid so it can be shipped) to make up for falling domestic gas. This repository holds the report, the data and the code behind it. Six models, built only from public data, estimate what LNG costs Bangladesh, how that cost moves with oil prices and with the mix of contract, spot and US-sourced cargoes, what it means for the government's subsidy bill, and how US LNG fits into US–Bangladesh trade.
 
 ## Central question
@@ -58,7 +66,7 @@ requirements.txt                  Python packages
 setup_windows.bat, run_all_models.bat, open_notebooks.bat   one-click Windows helpers
 ```
 
-**Dashboard note:** the dashboard was built in October 2026, before the final model run. Some of its figures (for example the war effect beyond world gas prices, US$4.88) were later revised. The report is the reference for every figure.
+**Dashboard note:** the dashboard was first built in October 2026 and updated on 5 December 2026 to the figures of the final model run (data to 7 November 2026). If any figure differs, the report is the reference.
 
 ## How to run
 
@@ -131,3 +139,7 @@ The original third-party documents used during research are **not** in this repo
 Prangon Sarwar, BBA, Institute of Business Administration (IBA), University of Dhaka. Internship at AmCham Bangladesh, 2026.
 
 The views in this report and repository are the author's own and do not represent those of AmCham Bangladesh or IBA, University of Dhaka.
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`). Data taken from third-party public sources keeps its publishers' own terms.
