@@ -65,6 +65,7 @@ dashboards/lng_dashboard.html     interactive dashboard (see note below)
 dashboards/live.js                latest-prices figures for the dashboard (written by scripts/update_live.py)
 data/live/                        latest monthly prices downloaded for the dashboard (not used by the report)
 scripts/update_live.py            monthly latest-prices update
+scripts/ai_monthly.py             monthly AI change note and cargo scout (Google Gemini)
 requirements.txt                  Python packages
 setup_windows.bat, run_all_models.bat, open_notebooks.bat   one-click Windows helpers
 ```
@@ -90,6 +91,18 @@ To change an assumption, edit `data/assumptions.csv` and run step 4 again.
 The dashboard's "Latest prices" panel runs each month's newest oil and gas prices through the report's own formulas (contract price, expected spot price, a year's bill, the loss on gas). It is **not part of the report**: it never changes `data/external/`, the model outputs or the report's figures.
 
 To update it by hand, run `python scripts/update_live.py`. It downloads Brent oil prices from FRED and gas prices from the World Bank Pink Sheet (no key needed), then writes `data/live/` and `dashboards/live.js`.
+
+### Monthly automation and AI helpers
+
+A GitHub job (`.github/workflows/monthly-update.yml`) runs on the 5th of each month, or by hand from the repository's **Actions** tab:
+
+1. `scripts/update_live.py` refreshes the latest prices (above).
+2. `scripts/ai_monthly.py` uses Google Gemini (free tier):
+   - **Change note:** two or three plain sentences on what changed since last month, shown in the panel. Every number in the note must match a computed figure; otherwise a fixed sentence is used.
+   - **Cargo scout:** reads Google News headlines for government approvals to buy LNG cargoes made after the latest one in the Cargo Price Log, and lists them with links in `data/live/cargo_scout.md`. It **never edits the log**: each item must be checked against its source and added by hand.
+3. The job saves the updated panel and opens a GitHub issue with the cargo list, so GitHub emails it to the repository owner.
+
+The Gemini key is read from the `GEMINI_API_KEY` environment variable (a repository secret on GitHub); it is never stored in the code. Without the key, the AI steps are skipped and the prices still update.
 
 ### Any system (pip and Jupyter)
 
