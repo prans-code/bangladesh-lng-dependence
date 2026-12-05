@@ -61,7 +61,10 @@ data/
   audit_trail/                    record of every change merged into the Cargo Price Log, with old values and sources
   sweep/                          evidence tables from the October 2026 source sweep (raw third-party files not included)
 outputs/                          model results (CSV) and charts (outputs/figures)
-dashboards/lng_dashboard.html     interactive dashboard (earlier version, see note below)
+dashboards/lng_dashboard.html     interactive dashboard (see note below)
+dashboards/live.js                latest-prices figures for the dashboard (written by scripts/update_live.py)
+data/live/                        latest monthly prices downloaded for the dashboard (not used by the report)
+scripts/update_live.py            monthly latest-prices update
 requirements.txt                  Python packages
 setup_windows.bat, run_all_models.bat, open_notebooks.bat   one-click Windows helpers
 ```
@@ -81,6 +84,12 @@ The models run in order: 1, then 2, then 3, 4, 5 and 6 (later models read earlie
 5. To read a model, double-click `open_notebooks.bat` and click a notebook in the browser tab that opens.
 
 To change an assumption, edit `data/assumptions.csv` and run step 4 again.
+
+### Latest prices (dashboard panel)
+
+The dashboard's "Latest prices" panel runs each month's newest oil and gas prices through the report's own formulas (contract price, expected spot price, a year's bill, the loss on gas). It is **not part of the report**: it never changes `data/external/`, the model outputs or the report's figures.
+
+To update it by hand, run `python scripts/update_live.py`. It downloads Brent oil prices from FRED and gas prices from the World Bank Pink Sheet (no key needed), then writes `data/live/` and `dashboards/live.js`.
 
 ### Any system (pip and Jupyter)
 
