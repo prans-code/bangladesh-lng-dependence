@@ -126,6 +126,18 @@ dfn{font-style:normal;border-bottom:1px dotted var(--muted);cursor:help}
 .mcard b{font:600 21px/1.1 var(--f-display)}
 .mcard span{font-size:14px;color:var(--ink-2)}
 
+/* ---------- latest prices (updated monthly, not part of the report) ---------- */
+.live{display:grid;gap:16px;padding:22px clamp(16px,2.6vw,28px);margin-bottom:40px;background:var(--paper);border-radius:8px;border-top:3px solid var(--base)}
+.live-h{display:grid;gap:6px}.live-h h2{font-size:clamp(24px,2.8vw,32px)}
+.live .kicker{color:var(--base)}
+.live-dek{font:400 16px/1.5 var(--f-read);color:var(--ink-2)}
+.live .note{font-size:12.5px;color:var(--muted)}
+.live-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.lt{display:grid;gap:2px;align-content:start;background:var(--bg);border-radius:6px;padding:12px 14px}
+.lt .k{font-size:13px;color:var(--muted)}.lt b{font:600 30px/1.1 var(--f-display);color:var(--ink)}
+.lt .e{font-size:12.5px;color:var(--ink-2)}
+.spark svg{width:100%;height:auto;display:block;margin-top:6px}
+.spark text{font:11px var(--f-ui);fill:var(--muted)}
 /* ---------- models ---------- */
 .mnav{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--mastH,57px));z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .mnav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
@@ -263,6 +275,21 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
       </figure>
     </section>
 
+    <section class="live" id="liveSec" hidden aria-labelledby="liveH">
+      <div class="live-h">
+        <span class="kicker">Latest prices · updated every month</span>
+        <h2 id="liveH">This month's prices, run through the report's models</h2>
+        <p class="live-dek">Not part of the report: the report's own figures stay as they were on 7 November 2026.</p>
+      </div>
+      <div class="live-grid">
+        <div class="lt"><span class="k">Brent oil, <span data-l="mon"></span></span><b class="num" data-l="brent"></b><span class="e">US$ a barrel</span><div class="spark" id="spBrent"></div></div>
+        <div class="lt"><span class="k">European gas (TTF), <span data-l="mon"></span></span><b class="num" data-l="ttf"></b><span class="e">US$ per MMBtu</span><div class="spark" id="spTtf"></div></div>
+        <div class="lt"><span class="k">Expected spot LNG price</span><b class="num" data-l="spot"></b><span class="e" data-l="spotE"></span></div>
+        <div class="lt"><span class="k">A year of LNG at these prices</span><b class="num" data-l="bill"></b><span class="e" data-l="billE"></span></div>
+        <div class="lt"><span class="k">Loss on gas at these prices</span><b class="num" data-l="loss"></b><span class="e" data-l="lossE"></span></div>
+      </div>
+      <p class="note" id="liveNote"></p>
+    </section>
     <div class="scrolly">
       <div class="steps" id="steps">
         <div class="step" data-s="ships"><div class="card">
@@ -638,6 +665,7 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
 
 <footer><div class="wrap">Prepared by Prangon Sarwar for a BBA internship report, IBA, University of Dhaka. Figures as of 7 November 2026. Not an AmCham publication.</div></footer>
 <div id="tip" role="status" aria-live="polite"></div>
+<script src="live.js"></script>
 <script>
 
 /* ---------- helpers ---------- */
@@ -982,7 +1010,7 @@ onSeg("seg6",v=>{S6.f=v;drawM6()});
 
 let whyDrawn=false,whyW=0;
 function drawWhy(){drawM1();drawPeer();Object.keys(prev).forEach(k=>{$(k).innerHTML="";delete prev[k]});drawM2();drawM3a();drawM3b();drawM4();drawM5();drawM6();whyDrawn=true;whyW=document.documentElement.clientWidth}
-function redrawAll(){if(DRAW[cur])setStage(cur,true);if(whyDrawn){drawM2();drawM3b();drawM5()}if(typeof renderCalc==="function")renderCalc()}
+function redrawAll(){if(DRAW[cur])setStage(cur,true);if(whyDrawn){drawM2();drawM3b();drawM5()}if(typeof renderCalc==="function")renderCalc();if(typeof renderLive==="function")renderLive()}
 
 /* =================== TABS =================== */
 const tabs=[...document.querySelectorAll('[role="tab"]')];
@@ -992,6 +1020,30 @@ function show(id,focus){tabs.forEach(t=>{const on=t.getAttribute("aria-controls"
 tabs.forEach((t,i)=>{t.addEventListener("click",()=>{show(t.getAttribute("aria-controls"));scrollTo({top:0})});t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const j=(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length;show(tabs[j].getAttribute("aria-controls"),true)}})});
 onSeg("segView",setView);
 
+
+/* =================== LATEST PRICES (dashboards/live.js, written monthly by scripts/update_live.py) =================== */
+const L=window.LIVE;
+function spark(id,months,vals,unit){const host=$(id);host.innerHTML="";const W=Math.max(160,Math.round(host.clientWidth||200)),H=56,P=4,Tp=6,B=H-16;
+  const mn=Math.min(...vals),mx=Math.max(...vals),x=i=>P+i*(W-2*P)/(vals.length-1),y=v=>B-(v-mn)/((mx-mn)||1)*(B-Tp);
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":`US$ ${unit}, last ${vals.length} months: from ${vals[0]} to ${vals[vals.length-1]}`},host);
+  el("path",{d:vals.map((v,i)=>`${i?"L":"M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""),fill:"none",stroke:css("--base"),"stroke-width":2,"stroke-linejoin":"round"},svg);
+  el("circle",{cx:x(vals.length-1),cy:y(vals[vals.length-1]),r:4,fill:css("--base"),stroke:css("--bg"),"stroke-width":2},svg);
+  const mname=m=>new Date(m+"-01").toLocaleDateString("en-GB",{month:"short",year:"numeric"});
+  txt(svg,P,H-3,mname(months[0]));txt(svg,W-P,H-3,mname(months[months.length-1]),{"text-anchor":"end"});
+  const hv=el("rect",{x:0,y:0,width:W,height:H,fill:"transparent"},svg);
+  hover(hv,e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(vals.length-1,Math.round(((e.clientX-r.left)/r.width*W-P)/(W-2*P)*(vals.length-1))));return `<b>${mname(months[i])}</b><br>US$${vals[i].toFixed(2)} ${unit}`})}
+function renderLive(){if(!L)return;const mon=new Date(L.data_month+"-01").toLocaleDateString("en-GB",{month:"long",year:"numeric"}),upd=new Date(L.updated).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  const set=(k,v)=>document.querySelectorAll(`[data-l="${k}"]`).forEach(n=>n.textContent=v),bn=v=>`US$${(v/1000).toFixed(2)} bn`;
+  set("mon",mon);set("brent",`US$${L.brent.toFixed(2)}`);set("ttf",`US$${L.ttf.toFixed(2)}`);set("spot",`US$${L.spot_price.toFixed(2)}`);
+  set("spotE",`per MMBtu, against US$${L.contract_price.toFixed(2)} for contract gas: a markup of US$${L.spot_premium.toFixed(2)}${L.war_markup_applied?" (includes the war-period markup, Model 1)":""}`);
+  const billCr=L.bill_usd_m*1e6*FX/1e7;
+  set("bill",EV?`Tk ${fmt(L.household4_bill_tk)}`:bn(L.bill_usd_m));
+  set("billE",EV?`for a household of four, if these prices held for a year (national bill Tk ${fmt(Math.round(billCr/100)*100)} crore)`:`if these prices held for a year, against the report's ${bn(L.report_bill_usd_m)} for FY2026–27 (central case)`);
+  set("loss",EV?`Tk ${fmt(Math.round(perPerson(L.loss_tk_crore)/10)*10)}`:`Tk ${fmt(L.loss_tk_crore)} cr`);
+  set("lossE",EV?`a person, if these prices held for a year (Tk ${fmt(L.loss_tk_crore)} crore in all)`:`a year that gas sale prices (Tk 23.90 per m³) would not recover`);
+  $("liveNote").textContent=`Data to ${mon}, updated ${upd}. Same formulas as the report: current supply plan of 86 contract and 23 spot cargoes; contract gas priced on the last three months' Brent; taka at the report's Tk 122.92 per US$. Brent: FRED. Gas: World Bank Pink Sheet (updated ${L.pink_sheet_updated}).`;
+  spark("spBrent",L.series.month,L.series.brent,"a barrel");spark("spTtf",L.series.month,L.series.ttf,"per MMBtu");$("liveSec").hidden=false}
+
 /* ---------- household share ---------- */
 const SF={oil:"Central"};
 function renderFam(){const n=+$("famN").value,i=+$("famY").value,fy=D.fy[i];seg("segFam",SF.oil);
@@ -1000,6 +1052,7 @@ function renderFam(){const n=+$("famN").value,i=+$("famY").value,fy=D.fy[i];seg(
   $("famBill").textContent=`Tk ${fmt(hb)}`;$("famBillE").textContent=`a year in ${fy} (national bill Tk ${fmt(Math.round(billCr/100)*100)} crore)`;
   $("famGap").textContent=`Tk ${fmt(hg)}`;$("famGapE").textContent=`a year in ${fy} (national loss Tk ${fmt(gapCr)} crore)`;
   $("famMon").textContent=`${(hg/GASBILL).toFixed(1)} months`}
+renderLive();
 ["famN","famY"].forEach(id=>$(id).addEventListener("change",renderFam));onSeg("segFam",v=>{SF.oil=v;renderFam()});renderFam();
 document.querySelectorAll("[data-go-fam]").forEach(b=>b.addEventListener("click",()=>{show("try");requestAnimationFrame(()=>$("famSec").scrollIntoView({behavior:RM?"auto":"smooth"}))}));
 /* ---------- What-if calculator ---------- */
