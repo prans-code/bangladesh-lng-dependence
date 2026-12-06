@@ -42,8 +42,8 @@ p{margin:0}
 .mast .wrap{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding-block:10px}
 .brand{font-family:var(--f-display);font-weight:700;font-size:22px;letter-spacing:.02em;white-space:nowrap}
 .brand b{color:var(--hot);font-weight:700}
-.tabs{display:flex;gap:2px;flex-wrap:wrap;flex:1;min-width:0}
-.tabs button{font:500 14px var(--f-ui);color:var(--ink-2);background:none;border:0;padding:8px 12px;border-radius:999px;cursor:pointer}
+.tabs{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;flex:1;min-width:0}
+.tabs button{font:500 14px var(--f-ui);color:var(--ink-2);background:none;border:0;padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .tabs button:hover:not([aria-selected="true"]){background:var(--paper);color:var(--ink)}
 .mode{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
