@@ -12,6 +12,15 @@ desktop.ini
 .DS_Store
 run_log.txt
 
+# Key and password files: never upload (keys live in environment variables or GitHub secrets)
+.env
+.env.*
+*.env
+*.pem
+*.key
+secrets.*
+credentials*.json
+
 # Signature images: never upload
 report/*signature*.png
 report/sig.png
