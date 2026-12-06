@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "data_month": "2026-11",
   "pink_sheet_updated": "December 02, 2026",
   "brent": 95.66,
@@ -96,7 +96,7 @@
       28.37
     ]
   },
-  "note": "In November 2026 Brent averaged US$95.66 a barrel and European gas US$28.37 per MMBtu, which puts a year of LNG at about US$6,064 million on the report's formulas.",
-  "note_by": "template",
+  "note": "In November 2026, Bangladesh's expected spot LNG price reached US$26.98 per MMBtu, while the contract LNG price stood at US$14.69 per MMBtu. At these prices, a year's LNG bill was US$6,064 million, leading to an annual loss on gas of Tk 51,800 crore.",
+  "note_by": "Google Gemini (gemini-flash-lite-latest), every number checked against the figures",
   "previous": null
 }
