@@ -84,6 +84,22 @@ def news(after):
     return items
 
 
+def cell(v):
+    """News text made safe for one cell of the issue's table: one line, no table or link syntax, no @mentions."""
+    s = re.sub(r"\s+", " ", str(v if v is not None else "")).strip()
+    for ch in "\\|[]<>`*_":
+        s = s.replace(ch, "\\" + ch)
+    return s.replace("@", "＠")[:120]
+
+
+def safe_link(url):
+    """Only plain https links, with characters that could break the markdown link encoded."""
+    url = (url or "").strip()
+    if not url.startswith("https://"):
+        return ""
+    return urllib.parse.quote(url, safe=":/?&=%#+.,;~-_!*'")
+
+
 def cargo_scout():
     log = pd.read_excel(ROOT / "data" / "LNG_Cargo_Price_Log.xlsx", sheet_name="Cargo Log")
     last = pd.to_datetime(log.loc[log["Date type"].ne("Delivery"), "Date"], errors="coerce").max().date()
@@ -123,9 +139,12 @@ Take every value only from the headline text; use null when a headline does not 
     if rows:
         lines += ["| Approval (first report) | Cargoes | Supplier | US$/MMBtu | Articles |", "|---|---|---|---|---|"]
         for r in rows:
-            links = "<br>".join(f"[{a['source']}: {a['title'][:80]}]({a['link']})" for a in r["arts"][:4])
-            lines.append(f"| {r.get('approval_date')} | {r.get('cargoes') or ''} | {r.get('supplier') or ''} | "
-                         f"{r.get('price_usd_mmbtu') or 'not in headline'} | {links} |")
+            links = "<br>".join(
+                (f"[{cell(a['source'])}: {cell(a['title'][:80])}]({safe_link(a['link'])})" if safe_link(a["link"])
+                 else f"{cell(a['source'])}: {cell(a['title'][:80])}") for a in r["arts"][:4])
+            lines.append(f"| {cell(r.get('approval_date'))} | {cell(r.get('cargoes') or '')} | "
+                         f"{cell(r.get('supplier') or '')} | "
+                         f"{cell(r.get('price_usd_mmbtu') or 'not in headline')} | {links} |")
     else:
         lines.append("No new approvals were found in this month's headlines.")
     (LIVE / "cargo_scout.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
