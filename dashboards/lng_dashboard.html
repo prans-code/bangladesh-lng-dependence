@@ -229,6 +229,10 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
 #tip{position:fixed;z-index:50;pointer-events:none;opacity:0;transition:opacity .12s;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;padding:8px 10px;border-radius:6px;max-width:280px;box-shadow:0 6px 20px rgba(0,0,0,.2)}
 #tip b{font-weight:600}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.now{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.now .kicker{display:block;margin-bottom:6px}.now-brent{font-size:15px;margin:0 0 10px}.now-brent b{font:500 22px var(--f-num)}
+.now ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.now li{font-size:14px;line-height:1.4}
+.now li a{color:var(--ink)}.now li span{color:var(--muted);font-size:12.5px}
 </style>
 
 </head>
@@ -293,6 +297,9 @@ footer{padding-block:28px 48px;font-size:13px;color:var(--muted)}
         <div class="lt"><span class="k">Loss on gas at these prices</span><b class="num" data-l="loss"></b><span class="e" data-l="lossE"></span></div>
       </div>
       <p class="note" id="liveNote"></p>
+      <div class="now" id="nowBox" hidden aria-live="polite"><span class="kicker">Between monthly updates · checked when you opened this page</span>
+        <p class="now-brent" id="nowBrent" hidden></p><ul id="nowNews"></ul>
+        <p class="note" style="margin-top:10px">Brent: daily price from FRED, usually a few days behind. Headlines: Google News, last two weeks, picked automatically and not checked.</p></div>
     </section>
     <div class="scrolly">
       <div class="steps" id="steps">
@@ -1058,6 +1065,13 @@ function renderFam(){const n=+$("famN").value,i=+$("famY").value,fy=D.fy[i];seg(
   $("famGap").textContent=`Tk ${fmt(hg)}`;$("famGapE").textContent=`a year in ${fy} (national loss Tk ${fmt(gapCr)} crore)`;
   $("famMon").textContent=`${(hg/GASBILL).toFixed(1)} months`}
 renderLive();
+/* live extras (Vercel function /api/now): latest daily Brent and this fortnight's headlines; hidden elsewhere */
+fetch('/api/now').then(r=>{if(!r.ok||!(r.headers.get('content-type')||'').includes('json'))throw new Error(r.status);return r.json()}).then(j=>{
+  const gb=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'long'}),esc2=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  if(j.brent){const ch=L&&L.brent?j.brent.price-L.brent:null;
+    $('nowBrent').innerHTML=`Brent oil, ${gb(j.brent.date)}: <b>US$${j.brent.price.toFixed(2)}</b> a barrel`+(ch==null?'':` · ${ch>=0?'up':'down'} US$${Math.abs(ch).toFixed(2)} on the monthly average above`);$('nowBrent').hidden=false}
+  $('nowNews').innerHTML=j.news.map(n=>`<li><a href="${esc2(n.link)}" target="_blank" rel="noopener">${esc2(n.title)}</a><br><span>${esc2(n.source)}${n.date?' · '+gb(n.date):''}</span></li>`).join('');
+  if(j.brent||j.news.length){$('nowBox').hidden=false;$('liveSec').hidden=false}}).catch(()=>{});
 ["famN","famY"].forEach(id=>$(id).addEventListener("change",renderFam));onSeg("segFam",v=>{SF.oil=v;renderFam()});renderFam();
 document.querySelectorAll("[data-go-fam]").forEach(b=>b.addEventListener("click",()=>{show("try");requestAnimationFrame(()=>$("famSec").scrollIntoView({behavior:RM?"auto":"smooth"}))}));
 /* ---------- What-if calculator ---------- */
