@@ -4,7 +4,9 @@
 
 BBA internship report by Prangon Sarwar, Institute of Business Administration (IBA), University of Dhaka. Internship at the American Chamber of Commerce in Bangladesh (AmCham Bangladesh), 1 September – 28 October 2026. Report submitted 16 November 2026; data last refreshed 7 November 2026.
 
-**[Read the full report (PDF)](report/LNG_Internship_Report_Prangon_Sarwar_public.pdf)** · **[Open the interactive dashboard](https://prans-code.github.io/bangladesh-lng-dependence/dashboards/lng_dashboard.html)**
+**[Read the full report (PDF)](report/LNG_Internship_Report_Prangon_Sarwar_public.pdf)** · **[Open the interactive dashboard](https://bangladesh-lng-dependence.vercel.app/)**
+
+The Vercel site adds the latest daily Brent oil price and the last two weeks of Bangladesh LNG headlines to the Latest prices panel, fetched when you open it. Mirror without those: [GitHub Pages](https://prans-code.github.io/bangladesh-lng-dependence/dashboards/lng_dashboard.html). The live panels run as small Vercel functions (in `api/`), so they only appear on the Vercel site; on GitHub Pages or a local copy the rest of the page works and those panels stay hidden.
 
 After March 2026, the spot price Bangladesh paid for LNG rose by US$6.29/MMBtu relative to the contract price, and the FY2029–30 import bill ranges from US$3.0 bn to US$6.4 bn depending on the oil price. Six models built on public data show where the exposure sits.
 
