@@ -86,6 +86,25 @@ The models run in order: 1, then 2, then 3, 4, 5 and 6 (later models read earlie
 
 To change an assumption, edit `data/assumptions.csv` and run step 4 again.
 
+### macOS or Linux (terminal)
+
+Needs Python 3.12 or later. In a terminal, from this folder:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python notebooks/validate_data.py            # data check: expect "0 failed"
+cd notebooks
+for n in 01_model1_spot_vs_longterm 02_model2_oil_scenarios 03_model3_subsidy_gap \
+         04_model4_us_trade_link 05_model5_drilling_payback 06_model6_demand_alternatives; do
+  python -m nbconvert --to notebook --execute --inplace "$n.ipynb" && echo "OK $n"
+done
+jupyter notebook                             # to read the notebooks
+```
+
+Charts are refreshed in `outputs/figures`. The same steps work in Windows PowerShell if you prefer them to the `.bat` files.
+
 ### Latest prices (dashboard panel)
 
 The dashboard's "Latest prices" panel runs each month's newest oil and gas prices through the report's own formulas (contract price, expected spot price, a year's bill, the loss on gas). It is **not part of the report**: it never changes `data/external/`, the model outputs or the report's figures.
