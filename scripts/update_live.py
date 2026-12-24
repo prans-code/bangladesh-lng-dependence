@@ -47,13 +47,18 @@ POP = 169.83e6               # 2022 census, adjusted, as in the dashboard
 PLAN = {"q17": 40, "oq": 16, "n26": 30, "spot": 23}
 
 
-def get(url, timeout=90):
-    req = urllib.request.Request(url, headers={"User-Agent": "lng-dashboard-updater/1.0"})
+def get(url, timeout=90, agent="lng-dashboard-updater/1.0"):
+    """Download a URL. With agent=None, Python's own name is sent instead."""
+    headers = {"Accept": "*/*"}
+    if agent:
+        headers["User-Agent"] = agent
+    req = urllib.request.Request(url, headers=headers)
     return urllib.request.urlopen(req, timeout=timeout).read()
 
 
 def download():
-    fred = pd.read_csv(io.BytesIO(get(FRED_URL)))
+    # FRED leaves requests with a custom name hanging; the World Bank refuses Python's own name.
+    fred = pd.read_csv(io.BytesIO(get(FRED_URL, agent=None)))
     fred.columns = ["month", "brent_fred"]
     fred["month"] = pd.to_datetime(fred["month"]).dt.strftime("%Y-%m")
     fred["brent_fred"] = pd.to_numeric(fred["brent_fred"], errors="coerce")
