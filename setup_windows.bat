@@ -24,7 +24,7 @@ echo Installing packages (first time takes a few minutes)...
 ".venv\Scripts\python.exe" -m pip install -r requirements.txt || (echo Package install failed - check your internet connection. & pause & exit /b 1)
 set PYTHONNOUSERSITE=1
 ".venv\Scripts\python.exe" -m ipykernel install --sys-prefix --name python3 --display-name "Python 3 (LNG-Research)"
-".venv\Scripts\python.exe" -c "import statsmodels, pandas, scipy, matplotlib, openpyxl, nbconvert; print('All packages found.')" || (echo A package is missing - send Claude this window's text. & pause & exit /b 1)
+".venv\Scripts\python.exe" -c "import statsmodels, pandas, scipy, matplotlib, openpyxl, nbconvert; print('All packages found.')" || (echo A package is missing - check this window's text. & pause & exit /b 1)
 echo.
 echo Setup finished. Next: double-click run_all_models.bat
 pause

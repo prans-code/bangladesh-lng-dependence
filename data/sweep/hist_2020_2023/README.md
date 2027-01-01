@@ -4,7 +4,7 @@ Three research passes (one per period) built cargo-by-cargo rows from public pre
 
 ## Independent spot-check
 
-Claude re-opened 8 sampled sources and all 8 matched:
+8 sampled sources were re-opened and all 8 matched:
 
 - BSS 6 Oct 2021 (Vitol US$35.8932, Gunvor US$36.9506)
 - The Daily Star 11 Mar 2021 (Vitol 7.44, AOT 8.345)

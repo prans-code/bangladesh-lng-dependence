@@ -27,7 +27,7 @@ type "%~dp0data_check.txt"
 type "%~dp0data_check.txt" >> "%LOG%"
 if not "%CHECK%"=="0" (
   echo.
-  echo The data check found a problem marked FAIL above. Fix it, or send Claude data_check.txt, then run again.
+  echo The data check found a problem marked FAIL above. See data_check.txt, fix it, then run again.
   pause
   exit /b 1
 )
@@ -49,7 +49,7 @@ for %%N in (01_model1_spot_vs_longterm 02_model2_oil_scenarios 03_model3_subsidy
 cd ..
 echo.
 if "%FAILED%"=="1" (
-  echo One or more models failed. Open run_log.txt and send Claude the lines near "FAILED".
+  echo One or more models failed. Open run_log.txt and look at the lines near "FAILED".
 ) else (
   echo All six models ran. Charts are in outputs\figures. Open the notebooks with open_notebooks.bat to read them.
 )
